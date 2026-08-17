@@ -46,36 +46,53 @@ Realised Outcome Evaluation
 Business Decision
 ```
 
-## Decision Lab Preview
-
-### Network Health
-Understand whether the network has enough inventory overall and where local shortages coexist with excess stock.
-
-![Network Health](docs/images/network_health.png)
-
-### Availability Risk
-Prioritise SKU × Site positions most likely to create lost-sales exposure.
-
-![Availability Risk](docs/images/availability_risk.png)
-
-### Recommendation Queue
-Translate risk into explainable actions such as stock transfer or broader CFC / supply review.
-
-![Recommendation Queue](docs/images/recommendation_queue.png)
-
-### Scenario Lab
-Test how forecast adjustments, donor safety cover and transfer economics change service and commercial outcomes.
-
-![Scenario Lab](docs/images/scenario_lab.png)
-
-### Model Diagnostics
-Evaluate WAPE, MAE and Bias alongside downstream availability consequences rather than selecting a model on forecast accuracy alone.
-
-![Model Diagnostics](docs/images/model_diagnostics.png)
-
 The central design principle is:
 
 > **Forecasting is an input to the decision, not the final analytical output.**
+
+## Decision Lab Preview
+
+### Network Health
+
+**Do we have enough inventory across the network, and is it sitting in the right locations?**
+
+![Network Health](docs/images/network_health.png)
+
+<details>
+<summary><strong>Availability Risk</strong> — Where are we most likely to lose sales?</summary>
+
+<br>
+
+![Availability Risk](docs/images/availability_risk.png)
+
+</details>
+
+<details>
+<summary><strong>Recommendation Queue</strong> — What should the business do about each risk?</summary>
+
+<br>
+
+![Recommendation Queue](docs/images/recommendation_queue.png)
+
+</details>
+
+<details>
+<summary><strong>Scenario Lab</strong> — What happens if we change the policy?</summary>
+
+<br>
+
+![Scenario Lab](docs/images/scenario_lab.png)
+
+</details>
+
+<details>
+<summary><strong>Model Diagnostics</strong> — Can we trust the forecast driving those decisions?</summary>
+
+<br>
+
+![Model Diagnostics](docs/images/model_diagnostics.png)
+
+</details>
 
 ## Interactive Decision Lab
 
