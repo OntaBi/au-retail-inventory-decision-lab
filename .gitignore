@@ -12,3 +12,8 @@ data/runtime/*
 !data/runtime/.gitkeep
 outputs/runtime/*
 !outputs/runtime/.gitkeep
+!outputs/runtime/recommendation_queue.csv
+!outputs/runtime/model_comparison.csv
+!outputs/runtime/pipeline_summary.json
+!outputs/runtime/monthly_units.csv
+!outputs/runtime/monthly_units.png

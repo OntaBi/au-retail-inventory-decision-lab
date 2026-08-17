@@ -1,0 +1,15 @@
+{
+  "series": 45432,
+  "risk_series": 379,
+  "lost_units_no_action": 2165.0,
+  "lost_units_with_action": 1995.0,
+  "units_protected": 170.0,
+  "sales_protected": 92137.15530000001,
+  "net_margin_benefit": 24437.59659,
+  "action_mix": {
+    "NO ACTION": 45053,
+    "TRANSFER STOCK": 291,
+    "REPLENISH FROM CFC": 72,
+    "MONITOR / ACCEPT RISK": 16
+  }
+}
