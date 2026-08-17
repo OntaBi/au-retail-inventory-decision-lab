@@ -6,6 +6,12 @@ The project connects **forecasting → availability risk → network rebalancing
 
 > **Data note:** All SKU, store, inventory, forecast and transaction-level records are synthetic. The project demonstrates analytical and decision-engineering methods, not observed retailer performance.
 
+## Live Demo
+
+🚀 **[Launch the AU Retail Inventory Decision Lab](https://au-retail-inventory-decision-lab.streamlit.app)**
+
+Explore Network Health, Availability Risk, Recommendation Queue, Scenario Lab and Model Diagnostics interactively.
+
 ## Executive Summary
 
 Retail availability is not simply a forecasting problem. A retailer can hold substantial inventory across its network while individual stores still face local shortages and lost-sales exposure.
