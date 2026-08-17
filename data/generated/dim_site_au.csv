@@ -1,0 +1,51 @@
+site_id,city,state,site_tier,climate_band,cfc_id,demand_index
+AU_ST_001,Melbourne CBD,VIC,Flagship,Cool Temperate,AU_CFC_01,1.383
+AU_ST_002,Chadstone,VIC,Flagship,Cool Temperate,AU_CFC_01,1.242
+AU_ST_003,Maribyrnong,VIC,Large,Cool Temperate,AU_CFC_01,1.168
+AU_ST_004,Richmond,VIC,Large,Cool Temperate,AU_CFC_01,1.186
+AU_ST_005,Southland,VIC,Large,Cool Temperate,AU_CFC_01,0.941
+AU_ST_006,Doncaster,VIC,Large,Cool Temperate,AU_CFC_01,0.991
+AU_ST_007,Fountain Gate,VIC,Large,Cool Temperate,AU_CFC_01,1.111
+AU_ST_008,Highpoint,VIC,Large,Cool Temperate,AU_CFC_01,1.073
+AU_ST_009,Geelong,VIC,Standard,Cool Temperate,AU_CFC_01,0.819
+AU_ST_010,Ballarat,VIC,Standard,Cool Temperate,AU_CFC_01,0.766
+AU_ST_011,Bendigo,VIC,Standard,Cool Temperate,AU_CFC_01,0.88
+AU_ST_012,Frankston,VIC,Standard,Cool Temperate,AU_CFC_01,0.873
+AU_ST_013,Epping,VIC,Standard,Cool Temperate,AU_CFC_01,0.824
+AU_ST_014,Sydney CBD,NSW,Flagship,Temperate,AU_CFC_02,1.477
+AU_ST_015,Parramatta,NSW,Flagship,Temperate,AU_CFC_02,1.401
+AU_ST_016,Chatswood,NSW,Large,Temperate,AU_CFC_02,1.027
+AU_ST_017,Bondi Junction,NSW,Large,Temperate,AU_CFC_02,1.133
+AU_ST_018,Macquarie,NSW,Large,Temperate,AU_CFC_02,1.019
+AU_ST_019,Castle Hill,NSW,Large,Temperate,AU_CFC_02,1.18
+AU_ST_020,Liverpool,NSW,Large,Temperate,AU_CFC_02,1.096
+AU_ST_021,Penrith,NSW,Large,Temperate,AU_CFC_02,1.084
+AU_ST_022,Miranda,NSW,Large,Temperate,AU_CFC_02,1.042
+AU_ST_023,Hurstville,NSW,Standard,Temperate,AU_CFC_02,0.904
+AU_ST_024,Newcastle,NSW,Standard,Temperate,AU_CFC_02,0.81
+AU_ST_025,Wollongong,NSW,Standard,Temperate,AU_CFC_02,0.792
+AU_ST_026,Wagga Wagga,NSW,Standard,Temperate,AU_CFC_02,0.797
+AU_ST_027,Coffs Harbour,NSW,Standard,Temperate,AU_CFC_02,0.856
+AU_ST_028,Orange,NSW,Standard,Temperate,AU_CFC_02,0.844
+AU_ST_029,Brisbane CBD,QLD,Flagship,Warm,AU_CFC_03,1.395
+AU_ST_030,Chermside,QLD,Large,Warm,AU_CFC_03,1.139
+AU_ST_031,Carindale,QLD,Large,Warm,AU_CFC_03,1.306
+AU_ST_032,Indooroopilly,QLD,Large,Warm,AU_CFC_03,1.065
+AU_ST_033,Gold Coast,QLD,Large,Warm,AU_CFC_03,1.056
+AU_ST_034,Sunshine Coast,QLD,Standard,Warm,AU_CFC_03,0.768
+AU_ST_035,Toowoomba,QLD,Standard,Warm,AU_CFC_03,0.861
+AU_ST_036,Townsville,QLD,Standard,Warm,AU_CFC_03,0.898
+AU_ST_037,Cairns,QLD,Standard,Warm,AU_CFC_03,0.813
+AU_ST_038,Perth CBD,WA,Flagship,Warm,AU_CFC_03,1.262
+AU_ST_039,Joondalup,WA,Large,Warm,AU_CFC_03,1.03
+AU_ST_040,Cannington,WA,Large,Warm,AU_CFC_03,1.159
+AU_ST_041,Morley,WA,Large,Warm,AU_CFC_03,1.167
+AU_ST_042,Rockingham,WA,Standard,Warm,AU_CFC_03,0.856
+AU_ST_043,Bunbury,WA,Standard,Warm,AU_CFC_03,0.777
+AU_ST_044,Adelaide CBD,SA,Flagship,Temperate,AU_CFC_01,1.375
+AU_ST_045,Marion,SA,Large,Temperate,AU_CFC_01,1.11
+AU_ST_046,Tea Tree Plaza,SA,Large,Temperate,AU_CFC_01,1.119
+AU_ST_047,Mount Gambier,SA,Standard,Temperate,AU_CFC_01,0.879
+AU_ST_048,Canberra Centre,ACT,Large,Cool Temperate,AU_CFC_02,1.12
+AU_ST_049,Belconnen,ACT,Standard,Cool Temperate,AU_CFC_02,0.866
+AU_ST_050,Hobart,TAS,Standard,Cool Temperate,AU_CFC_01,0.824

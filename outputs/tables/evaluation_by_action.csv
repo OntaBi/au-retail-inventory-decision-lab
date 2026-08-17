@@ -1,0 +1,4 @@
+recommended_action,recommendations,actual_shortage_series,no_action_lost_units,with_action_lost_units,actual_units_protected,actual_sales_protected,actual_margin_protected,action_cost,actual_net_margin_benefit,lost_units_reduction
+MONITOR / ACCEPT RISK,7,3,13.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0
+REPLENISH FROM CFC,47,19,42.0,22.0,20.0,1060.27,278.1,219.20000000000002,58.89999999999998,20.0
+TRANSFER STOCK,259,110,176.0,33.0,143.0,61666.57,18318.324166666665,3273.25,15045.074166666667,143.0

@@ -1,0 +1,1201 @@
+sku_id,category,subcategory,brand,rrp_aud,base_daily_demand,supplier_lead_days
+TECH-000001,Computing,Keyboards & Mice,Brand-54,1471.87,0.02341,12
+TECH-000002,Computing,Keyboards & Mice,Brand-41,613.02,0.05483,21
+TECH-000003,Computing,Monitors,Brand-54,244.4,0.13423,31
+TECH-000004,Computing,Desktops,Brand-46,1388.17,0.10195,23
+TECH-000005,Computing,Keyboards & Mice,Brand-25,801.28,0.052,14
+TECH-000006,Computing,Monitors,Brand-23,319.25,0.02668,16
+TECH-000007,Computing,Keyboards & Mice,Brand-05,336.18,0.09562,33
+TECH-000008,Computing,Monitors,Brand-11,1054.14,0.07493,21
+TECH-000009,Computing,Monitors,Brand-33,1060.91,0.09288,13
+TECH-000010,Computing,Laptops,Brand-09,191.25,0.02826,5
+TECH-000011,Computing,Desktops,Brand-13,617.89,0.06745,33
+TECH-000012,Computing,Laptops,Brand-40,1155.57,0.06227,17
+TECH-000013,Computing,Desktops,Brand-51,402.66,0.01984,34
+TECH-000014,Computing,Laptops,Brand-28,246.67,0.08914,34
+TECH-000015,Computing,Monitors,Brand-22,1166.07,0.17035,11
+TECH-000016,Computing,Keyboards & Mice,Brand-64,1220.82,0.05766,17
+TECH-000017,Computing,Monitors,Brand-73,232.84,0.12241,26
+TECH-000018,Computing,Laptops,Brand-65,407.47,0.04358,22
+TECH-000019,Computing,Laptops,Brand-61,1772.92,0.04566,24
+TECH-000020,Computing,Monitors,Brand-12,961.09,0.05626,22
+TECH-000021,Computing,Keyboards & Mice,Brand-34,225.53,0.07832,8
+TECH-000022,Computing,Monitors,Brand-53,434.32,0.19171,7
+TECH-000023,Computing,Keyboards & Mice,Brand-14,864.5,0.0343,35
+TECH-000024,Computing,Desktops,Brand-49,454.5,0.05696,22
+TECH-000025,Computing,Monitors,Brand-39,2327.63,0.08377,5
+TECH-000026,Computing,Laptops,Brand-54,660.16,0.09009,19
+TECH-000027,Computing,Desktops,Brand-38,828.53,0.08106,34
+TECH-000028,Computing,Monitors,Brand-68,722.93,0.0604,17
+TECH-000029,Computing,Laptops,Brand-72,1635.02,0.05963,12
+TECH-000030,Computing,Desktops,Brand-54,240.54,0.06431,25
+TECH-000031,Computing,Keyboards & Mice,Brand-62,1254.21,0.13563,23
+TECH-000032,Computing,Keyboards & Mice,Brand-19,332.85,0.03966,4
+TECH-000033,Computing,Monitors,Brand-67,484.65,0.12225,34
+TECH-000034,Computing,Monitors,Brand-51,2292.72,0.05972,12
+TECH-000035,Computing,Keyboards & Mice,Brand-75,356.55,0.09216,20
+TECH-000036,Computing,Laptops,Brand-78,575.25,0.07569,35
+TECH-000037,Computing,Keyboards & Mice,Brand-72,1328.72,0.06137,6
+TECH-000038,Computing,Desktops,Brand-02,418.46,0.04973,28
+TECH-000039,Computing,Keyboards & Mice,Brand-08,488.21,0.20197,15
+TECH-000040,Computing,Monitors,Brand-76,2196.32,0.21944,10
+TECH-000041,Computing,Keyboards & Mice,Brand-13,1656.21,0.05073,15
+TECH-000042,Computing,Desktops,Brand-04,1859.96,0.0351,9
+TECH-000043,Computing,Monitors,Brand-78,1434.93,0.0666,17
+TECH-000044,Computing,Laptops,Brand-14,186.82,0.07135,10
+TECH-000045,Computing,Keyboards & Mice,Brand-10,1099.4,0.06454,33
+TECH-000046,Computing,Desktops,Brand-34,849.56,0.05255,9
+TECH-000047,Computing,Laptops,Brand-60,1215.99,0.06834,17
+TECH-000048,Computing,Laptops,Brand-07,2142.73,0.0528,16
+TECH-000049,Computing,Desktops,Brand-54,663.57,0.17509,20
+TECH-000050,Computing,Monitors,Brand-40,2127.03,0.0796,3
+TECH-000051,Computing,Keyboards & Mice,Brand-09,978.35,0.07135,27
+TECH-000052,Computing,Monitors,Brand-14,2375.81,0.03616,22
+TECH-000053,Computing,Monitors,Brand-38,1542.02,0.04369,30
+TECH-000054,Computing,Laptops,Brand-24,240.91,0.04174,30
+TECH-000055,Computing,Monitors,Brand-43,335.02,0.03111,33
+TECH-000056,Computing,Keyboards & Mice,Brand-24,900.94,0.03555,16
+TECH-000057,Computing,Keyboards & Mice,Brand-70,1026.4,0.02325,20
+TECH-000058,Computing,Laptops,Brand-80,338.63,0.25088,27
+TECH-000059,Computing,Keyboards & Mice,Brand-06,238.43,0.05128,14
+TECH-000060,Computing,Laptops,Brand-26,1627.93,0.05602,13
+TECH-000061,Computing,Desktops,Brand-14,2105.34,0.05099,22
+TECH-000062,Computing,Laptops,Brand-44,245.02,0.05518,3
+TECH-000063,Computing,Keyboards & Mice,Brand-05,286.95,0.09387,20
+TECH-000064,Computing,Desktops,Brand-67,514.95,0.06945,13
+TECH-000065,Computing,Keyboards & Mice,Brand-69,1862.16,0.08395,19
+TECH-000066,Computing,Laptops,Brand-19,338.71,0.20752,11
+TECH-000067,Computing,Monitors,Brand-04,547.03,0.03001,6
+TECH-000068,Computing,Keyboards & Mice,Brand-33,206.79,0.01904,33
+TECH-000069,Computing,Keyboards & Mice,Brand-73,1712.25,0.03005,13
+TECH-000070,Computing,Keyboards & Mice,Brand-51,1442.89,0.05416,24
+TECH-000071,Computing,Keyboards & Mice,Brand-43,257.82,0.07461,34
+TECH-000072,Computing,Keyboards & Mice,Brand-63,619.41,0.07591,15
+TECH-000073,Computing,Laptops,Brand-12,366.68,0.01887,8
+TECH-000074,Computing,Monitors,Brand-28,334.95,0.12451,15
+TECH-000075,Computing,Monitors,Brand-31,431.59,0.03132,10
+TECH-000076,Computing,Monitors,Brand-54,2268.11,0.23268,33
+TECH-000077,Computing,Monitors,Brand-43,432.59,0.23463,19
+TECH-000078,Computing,Desktops,Brand-45,1542.15,0.07013,20
+TECH-000079,Computing,Laptops,Brand-59,388.55,0.02862,22
+TECH-000080,Computing,Desktops,Brand-74,1792.46,0.15535,7
+TECH-000081,Computing,Desktops,Brand-59,232.04,0.11313,20
+TECH-000082,Computing,Keyboards & Mice,Brand-77,259.79,0.04603,34
+TECH-000083,Computing,Monitors,Brand-63,878.55,0.04041,33
+TECH-000084,Computing,Keyboards & Mice,Brand-58,354.1,0.04123,22
+TECH-000085,Computing,Laptops,Brand-14,932.91,0.15358,3
+TECH-000086,Computing,Desktops,Brand-55,624.71,0.0704,20
+TECH-000087,Computing,Desktops,Brand-40,1521.1,0.01513,7
+TECH-000088,Computing,Keyboards & Mice,Brand-63,247.82,0.19346,6
+TECH-000089,Computing,Desktops,Brand-34,1042.79,0.04431,9
+TECH-000090,Computing,Desktops,Brand-60,438.73,0.07914,32
+TECH-000091,Computing,Keyboards & Mice,Brand-30,370.69,0.06011,13
+TECH-000092,Computing,Laptops,Brand-07,267.09,0.03119,33
+TECH-000093,Computing,Laptops,Brand-59,500.97,0.03913,34
+TECH-000094,Computing,Keyboards & Mice,Brand-50,1446.07,0.0674,18
+TECH-000095,Computing,Laptops,Brand-58,2508.82,0.12255,16
+TECH-000096,Computing,Laptops,Brand-71,1744.36,0.0158,24
+TECH-000097,Computing,Laptops,Brand-55,865.92,0.07225,6
+TECH-000098,Computing,Monitors,Brand-35,1631.13,0.0211,12
+TECH-000099,Computing,Laptops,Brand-25,586.44,0.0975,27
+TECH-000100,Computing,Keyboards & Mice,Brand-32,241.84,0.06951,35
+TECH-000101,Computing,Keyboards & Mice,Brand-67,384.17,0.11081,24
+TECH-000102,Computing,Keyboards & Mice,Brand-11,1064.8,0.11555,24
+TECH-000103,Computing,Keyboards & Mice,Brand-03,1974.98,0.04025,17
+TECH-000104,Computing,Laptops,Brand-65,1432.49,0.05035,9
+TECH-000105,Computing,Keyboards & Mice,Brand-03,1038.36,0.06142,8
+TECH-000106,Computing,Laptops,Brand-79,907.75,0.02299,29
+TECH-000107,Computing,Laptops,Brand-05,1739.13,0.11466,34
+TECH-000108,Computing,Keyboards & Mice,Brand-68,1414.77,0.17387,26
+TECH-000109,Computing,Monitors,Brand-17,200.37,0.17715,21
+TECH-000110,Computing,Desktops,Brand-36,1747.15,0.02302,8
+TECH-000111,Computing,Laptops,Brand-22,301.4,0.11922,20
+TECH-000112,Computing,Keyboards & Mice,Brand-41,921.47,0.0316,4
+TECH-000113,Computing,Laptops,Brand-71,201.55,0.01789,16
+TECH-000114,Computing,Laptops,Brand-62,229.95,0.03094,9
+TECH-000115,Computing,Desktops,Brand-63,612.44,0.05833,31
+TECH-000116,Computing,Desktops,Brand-20,265.2,0.05223,34
+TECH-000117,Computing,Desktops,Brand-56,842.56,0.05265,17
+TECH-000118,Computing,Keyboards & Mice,Brand-37,267.56,0.08593,19
+TECH-000119,Computing,Laptops,Brand-10,638.51,0.07027,34
+TECH-000120,Computing,Monitors,Brand-50,406.11,0.08496,17
+TECH-000121,Computing,Keyboards & Mice,Brand-33,980.06,0.03669,30
+TECH-000122,Computing,Laptops,Brand-49,866.03,0.04805,13
+TECH-000123,Computing,Monitors,Brand-38,550.16,0.14822,6
+TECH-000124,Computing,Desktops,Brand-48,815.45,0.05447,26
+TECH-000125,Computing,Desktops,Brand-26,1027.78,0.05236,14
+TECH-000126,Computing,Desktops,Brand-43,569.62,0.43386,23
+TECH-000127,Computing,Keyboards & Mice,Brand-59,707.78,0.0714,7
+TECH-000128,Computing,Keyboards & Mice,Brand-59,690.77,0.03814,20
+TECH-000129,Computing,Desktops,Brand-67,416.81,0.10794,31
+TECH-000130,Computing,Keyboards & Mice,Brand-07,208.79,0.09269,12
+TECH-000131,Computing,Desktops,Brand-26,285.69,0.01788,32
+TECH-000132,Computing,Laptops,Brand-57,1638.88,0.17846,31
+TECH-000133,Computing,Laptops,Brand-49,271.28,0.02266,19
+TECH-000134,Computing,Monitors,Brand-07,2326.82,0.09142,35
+TECH-000135,Computing,Keyboards & Mice,Brand-56,412.95,0.02173,27
+TECH-000136,Computing,Monitors,Brand-27,996.58,0.11813,3
+TECH-000137,Computing,Monitors,Brand-14,731.51,0.04072,16
+TECH-000138,Computing,Keyboards & Mice,Brand-77,2525.64,0.03528,21
+TECH-000139,Computing,Desktops,Brand-12,2533.67,0.18367,30
+TECH-000140,Computing,Monitors,Brand-67,222.9,0.08051,27
+TECH-000141,Computing,Keyboards & Mice,Brand-13,630.31,0.03395,11
+TECH-000142,Computing,Keyboards & Mice,Brand-51,202.79,0.10578,10
+TECH-000143,Computing,Keyboards & Mice,Brand-47,666.43,0.01192,3
+TECH-000144,Computing,Laptops,Brand-68,345.03,0.0799,30
+TECH-000145,Computing,Monitors,Brand-54,1018.81,0.05961,23
+TECH-000146,Computing,Laptops,Brand-60,479.1,0.10772,20
+TECH-000147,Computing,Monitors,Brand-39,1716.39,0.08275,25
+TECH-000148,Computing,Keyboards & Mice,Brand-35,692.91,0.03886,33
+TECH-000149,Computing,Monitors,Brand-28,1743.16,0.03525,3
+TECH-000150,Computing,Monitors,Brand-51,2085.02,0.03852,23
+TECH-000151,Computing,Monitors,Brand-16,444.88,0.05959,23
+TECH-000152,Computing,Keyboards & Mice,Brand-34,595.74,0.02356,13
+TECH-000153,Computing,Monitors,Brand-23,183.55,0.03497,20
+TECH-000154,Computing,Desktops,Brand-65,2476.7,0.16417,23
+TECH-000155,Computing,Desktops,Brand-73,1375.01,0.01179,12
+TECH-000156,Computing,Keyboards & Mice,Brand-37,1452.66,0.11181,31
+TECH-000157,Computing,Keyboards & Mice,Brand-36,1272.49,0.03658,34
+TECH-000158,Computing,Desktops,Brand-09,2398.66,0.07997,35
+TECH-000159,Computing,Keyboards & Mice,Brand-60,1277.05,0.04926,3
+TECH-000160,Computing,Laptops,Brand-41,200.8,0.04595,28
+TECH-000161,Computing,Keyboards & Mice,Brand-38,2501.52,0.01862,10
+TECH-000162,Computing,Monitors,Brand-52,1498.67,0.04254,5
+TECH-000163,Computing,Monitors,Brand-74,1532.58,0.11578,10
+TECH-000164,Computing,Laptops,Brand-77,486.96,0.03174,4
+TECH-000165,Computing,Keyboards & Mice,Brand-58,1092.51,0.09218,3
+TECH-000166,Computing,Keyboards & Mice,Brand-32,1296.56,0.07955,29
+TECH-000167,Computing,Laptops,Brand-50,336.72,0.04867,17
+TECH-000168,Computing,Laptops,Brand-22,711.36,0.09384,25
+TECH-000169,Computing,Desktops,Brand-72,525.68,0.17831,11
+TECH-000170,Computing,Laptops,Brand-42,1754.86,0.41902,14
+TECH-000171,Computing,Desktops,Brand-48,399.91,0.05346,6
+TECH-000172,Computing,Monitors,Brand-70,1920.5,0.10146,9
+TECH-000173,Computing,Monitors,Brand-58,448.54,0.11059,20
+TECH-000174,Computing,Keyboards & Mice,Brand-63,397.16,0.06035,16
+TECH-000175,Computing,Laptops,Brand-80,835.51,0.02677,27
+TECH-000176,Computing,Desktops,Brand-40,513.22,0.25286,33
+TECH-000177,Computing,Laptops,Brand-30,257.69,0.0302,14
+TECH-000178,Computing,Laptops,Brand-25,188.7,0.07595,17
+TECH-000179,Computing,Monitors,Brand-34,450.18,0.01977,34
+TECH-000180,Computing,Keyboards & Mice,Brand-79,762.96,0.06303,12
+TECH-000181,Computing,Desktops,Brand-27,337.22,0.09458,13
+TECH-000182,Computing,Desktops,Brand-18,1306.59,0.08133,22
+TECH-000183,Computing,Keyboards & Mice,Brand-20,400.38,0.12202,8
+TECH-000184,Computing,Laptops,Brand-01,1858.73,0.09046,12
+TECH-000185,Computing,Desktops,Brand-63,1491.85,0.12036,31
+TECH-000186,Computing,Monitors,Brand-48,2563.47,0.04886,25
+TECH-000187,Computing,Laptops,Brand-45,295.14,0.19661,17
+TECH-000188,Computing,Desktops,Brand-63,2307.77,0.05601,19
+TECH-000189,Computing,Keyboards & Mice,Brand-77,198.08,0.03686,12
+TECH-000190,Computing,Laptops,Brand-46,347.25,0.03459,5
+TECH-000191,Computing,Keyboards & Mice,Brand-26,714.13,0.05603,31
+TECH-000192,Computing,Laptops,Brand-63,502.55,0.03311,4
+TECH-000193,Computing,Keyboards & Mice,Brand-25,312.86,0.05699,10
+TECH-000194,Computing,Monitors,Brand-24,180.8,0.03173,6
+TECH-000195,Computing,Laptops,Brand-41,180.59,0.02785,3
+TECH-000196,Computing,Monitors,Brand-45,569.49,0.03202,28
+TECH-000197,Computing,Laptops,Brand-26,360.74,0.01294,33
+TECH-000198,Computing,Monitors,Brand-27,1115.96,0.08193,10
+TECH-000199,Computing,Monitors,Brand-04,2158.94,0.02985,31
+TECH-000200,Computing,Desktops,Brand-49,269.0,0.0584,4
+TECH-000201,Computing,Laptops,Brand-01,2093.31,0.11702,29
+TECH-000202,Computing,Laptops,Brand-57,241.86,0.1375,23
+TECH-000203,Computing,Laptops,Brand-48,822.98,0.01752,19
+TECH-000204,Computing,Laptops,Brand-43,1757.62,0.09694,23
+TECH-000205,Computing,Keyboards & Mice,Brand-69,1417.91,0.0674,11
+TECH-000206,Computing,Keyboards & Mice,Brand-78,605.77,0.2417,22
+TECH-000207,Computing,Desktops,Brand-66,472.66,0.12372,21
+TECH-000208,Computing,Keyboards & Mice,Brand-24,895.25,0.10562,10
+TECH-000209,Computing,Keyboards & Mice,Brand-07,420.37,0.08544,27
+TECH-000210,Computing,Monitors,Brand-57,189.39,0.0266,8
+TECH-000211,Mobile & Tablets,Tablets,Brand-60,941.18,0.1581,7
+TECH-000212,Mobile & Tablets,Chargers,Brand-19,675.04,0.06876,7
+TECH-000213,Mobile & Tablets,Smartphones,Brand-14,901.01,0.06206,7
+TECH-000214,Mobile & Tablets,Chargers,Brand-74,121.41,0.21677,3
+TECH-000215,Mobile & Tablets,Tablets,Brand-11,657.24,0.07108,6
+TECH-000216,Mobile & Tablets,Chargers,Brand-14,570.86,0.0533,23
+TECH-000217,Mobile & Tablets,Tablets,Brand-48,139.0,0.08586,14
+TECH-000218,Mobile & Tablets,Wearables,Brand-16,1366.35,0.12169,3
+TECH-000219,Mobile & Tablets,Chargers,Brand-70,235.15,0.06111,23
+TECH-000220,Mobile & Tablets,Wearables,Brand-43,600.39,0.07808,16
+TECH-000221,Mobile & Tablets,Chargers,Brand-46,990.84,0.05402,26
+TECH-000222,Mobile & Tablets,Chargers,Brand-74,406.28,0.05137,19
+TECH-000223,Mobile & Tablets,Tablets,Brand-42,1215.51,0.04134,34
+TECH-000224,Mobile & Tablets,Smartphones,Brand-53,1596.0,0.07084,16
+TECH-000225,Mobile & Tablets,Tablets,Brand-77,185.3,0.04202,25
+TECH-000226,Mobile & Tablets,Smartphones,Brand-79,1459.77,0.02574,33
+TECH-000227,Mobile & Tablets,Chargers,Brand-59,470.6,0.06068,24
+TECH-000228,Mobile & Tablets,Tablets,Brand-08,539.89,0.00867,27
+TECH-000229,Mobile & Tablets,Chargers,Brand-46,1170.17,0.02638,28
+TECH-000230,Mobile & Tablets,Chargers,Brand-69,1488.02,0.04698,29
+TECH-000231,Mobile & Tablets,Tablets,Brand-60,217.46,0.04665,9
+TECH-000232,Mobile & Tablets,Chargers,Brand-65,359.42,0.05556,26
+TECH-000233,Mobile & Tablets,Wearables,Brand-26,378.18,0.58604,21
+TECH-000234,Mobile & Tablets,Wearables,Brand-01,394.48,0.04579,22
+TECH-000235,Mobile & Tablets,Smartphones,Brand-16,467.65,0.06076,14
+TECH-000236,Mobile & Tablets,Tablets,Brand-27,175.71,0.08069,8
+TECH-000237,Mobile & Tablets,Smartphones,Brand-77,322.12,0.0293,9
+TECH-000238,Mobile & Tablets,Smartphones,Brand-47,1074.09,0.03606,32
+TECH-000239,Mobile & Tablets,Chargers,Brand-15,216.01,0.04433,4
+TECH-000240,Mobile & Tablets,Tablets,Brand-11,255.22,0.02876,4
+TECH-000241,Mobile & Tablets,Smartphones,Brand-53,1954.56,0.01522,32
+TECH-000242,Mobile & Tablets,Smartphones,Brand-11,250.07,0.05516,12
+TECH-000243,Mobile & Tablets,Chargers,Brand-73,1537.02,0.11756,23
+TECH-000244,Mobile & Tablets,Chargers,Brand-48,1918.89,0.07316,5
+TECH-000245,Mobile & Tablets,Smartphones,Brand-45,290.94,0.00981,29
+TECH-000246,Mobile & Tablets,Chargers,Brand-33,721.59,0.04428,20
+TECH-000247,Mobile & Tablets,Tablets,Brand-13,250.67,0.12649,15
+TECH-000248,Mobile & Tablets,Wearables,Brand-60,1018.19,0.01967,12
+TECH-000249,Mobile & Tablets,Smartphones,Brand-61,389.59,0.05343,4
+TECH-000250,Mobile & Tablets,Smartphones,Brand-33,1855.98,0.05052,6
+TECH-000251,Mobile & Tablets,Tablets,Brand-22,160.7,0.02738,23
+TECH-000252,Mobile & Tablets,Smartphones,Brand-05,399.59,0.03796,17
+TECH-000253,Mobile & Tablets,Smartphones,Brand-69,947.09,0.16713,20
+TECH-000254,Mobile & Tablets,Wearables,Brand-27,247.16,0.04726,11
+TECH-000255,Mobile & Tablets,Smartphones,Brand-72,1847.79,0.03938,13
+TECH-000256,Mobile & Tablets,Wearables,Brand-37,499.96,0.08004,20
+TECH-000257,Mobile & Tablets,Tablets,Brand-11,424.76,0.05968,9
+TECH-000258,Mobile & Tablets,Chargers,Brand-67,487.64,0.07426,34
+TECH-000259,Mobile & Tablets,Chargers,Brand-17,601.93,0.05578,31
+TECH-000260,Mobile & Tablets,Smartphones,Brand-13,169.61,0.11248,33
+TECH-000261,Mobile & Tablets,Smartphones,Brand-38,703.71,0.07318,20
+TECH-000262,Mobile & Tablets,Wearables,Brand-68,206.88,0.07828,35
+TECH-000263,Mobile & Tablets,Tablets,Brand-38,1037.58,0.08226,30
+TECH-000264,Mobile & Tablets,Chargers,Brand-45,323.92,0.1594,4
+TECH-000265,Mobile & Tablets,Wearables,Brand-50,1209.96,0.05934,24
+TECH-000266,Mobile & Tablets,Chargers,Brand-17,222.3,0.02887,33
+TECH-000267,Mobile & Tablets,Chargers,Brand-01,769.86,0.02224,12
+TECH-000268,Mobile & Tablets,Tablets,Brand-32,143.74,0.06092,18
+TECH-000269,Mobile & Tablets,Chargers,Brand-51,186.9,0.06977,8
+TECH-000270,Mobile & Tablets,Chargers,Brand-34,303.64,0.13163,26
+TECH-000271,Mobile & Tablets,Wearables,Brand-48,818.2,0.08179,23
+TECH-000272,Mobile & Tablets,Chargers,Brand-45,325.17,0.10091,8
+TECH-000273,Mobile & Tablets,Wearables,Brand-04,1405.7,0.02162,12
+TECH-000274,Mobile & Tablets,Chargers,Brand-23,1062.01,0.04779,35
+TECH-000275,Mobile & Tablets,Smartphones,Brand-25,818.3,0.17238,26
+TECH-000276,Mobile & Tablets,Tablets,Brand-32,1028.25,0.0766,16
+TECH-000277,Mobile & Tablets,Wearables,Brand-41,973.73,0.06528,13
+TECH-000278,Mobile & Tablets,Tablets,Brand-33,788.11,0.04409,14
+TECH-000279,Mobile & Tablets,Tablets,Brand-11,431.59,0.07591,13
+TECH-000280,Mobile & Tablets,Wearables,Brand-59,807.72,0.07805,24
+TECH-000281,Mobile & Tablets,Chargers,Brand-16,310.23,0.04143,34
+TECH-000282,Mobile & Tablets,Chargers,Brand-74,245.92,0.06169,25
+TECH-000283,Mobile & Tablets,Chargers,Brand-12,267.16,0.09283,12
+TECH-000284,Mobile & Tablets,Wearables,Brand-60,1694.9,0.09259,9
+TECH-000285,Mobile & Tablets,Chargers,Brand-77,923.01,0.01236,27
+TECH-000286,Mobile & Tablets,Tablets,Brand-06,740.14,0.13973,13
+TECH-000287,Mobile & Tablets,Tablets,Brand-55,383.77,0.08426,20
+TECH-000288,Mobile & Tablets,Tablets,Brand-77,1529.87,0.03977,23
+TECH-000289,Mobile & Tablets,Chargers,Brand-69,1825.98,0.02988,31
+TECH-000290,Mobile & Tablets,Wearables,Brand-36,498.82,0.03432,23
+TECH-000291,Mobile & Tablets,Tablets,Brand-74,244.16,0.08782,13
+TECH-000292,Mobile & Tablets,Chargers,Brand-02,2064.86,0.0513,27
+TECH-000293,Mobile & Tablets,Smartphones,Brand-39,1102.85,0.02204,26
+TECH-000294,Mobile & Tablets,Smartphones,Brand-51,782.97,0.0647,12
+TECH-000295,Mobile & Tablets,Tablets,Brand-33,659.77,0.16928,24
+TECH-000296,Mobile & Tablets,Chargers,Brand-46,1466.52,0.0569,8
+TECH-000297,Mobile & Tablets,Tablets,Brand-64,319.0,0.16819,10
+TECH-000298,Mobile & Tablets,Smartphones,Brand-49,1141.18,0.05038,6
+TECH-000299,Mobile & Tablets,Tablets,Brand-16,2191.12,0.06996,3
+TECH-000300,Mobile & Tablets,Tablets,Brand-71,727.73,0.16701,33
+TECH-000301,Mobile & Tablets,Chargers,Brand-12,146.94,0.08113,11
+TECH-000302,Mobile & Tablets,Tablets,Brand-18,1573.84,0.02171,24
+TECH-000303,Mobile & Tablets,Wearables,Brand-15,1351.66,0.04869,19
+TECH-000304,Mobile & Tablets,Wearables,Brand-24,514.96,0.06766,25
+TECH-000305,Mobile & Tablets,Smartphones,Brand-80,2149.66,0.05662,6
+TECH-000306,Mobile & Tablets,Smartphones,Brand-10,996.83,0.1453,35
+TECH-000307,Mobile & Tablets,Smartphones,Brand-34,458.99,0.09142,15
+TECH-000308,Mobile & Tablets,Wearables,Brand-26,335.38,0.02239,28
+TECH-000309,Mobile & Tablets,Chargers,Brand-34,1307.96,0.10881,10
+TECH-000310,Mobile & Tablets,Wearables,Brand-14,1234.61,0.04997,19
+TECH-000311,Mobile & Tablets,Wearables,Brand-71,182.38,0.13441,13
+TECH-000312,Mobile & Tablets,Smartphones,Brand-23,566.96,0.08217,5
+TECH-000313,Mobile & Tablets,Smartphones,Brand-35,120.18,0.05014,6
+TECH-000314,Mobile & Tablets,Smartphones,Brand-60,800.09,0.05535,30
+TECH-000315,Mobile & Tablets,Smartphones,Brand-69,183.95,0.03121,21
+TECH-000316,Mobile & Tablets,Wearables,Brand-04,1300.25,0.05277,6
+TECH-000317,Mobile & Tablets,Wearables,Brand-21,1026.12,0.06103,9
+TECH-000318,Mobile & Tablets,Wearables,Brand-58,1064.02,0.01118,18
+TECH-000319,Mobile & Tablets,Wearables,Brand-17,227.02,0.06004,34
+TECH-000320,Mobile & Tablets,Smartphones,Brand-27,154.1,0.12376,8
+TECH-000321,Mobile & Tablets,Smartphones,Brand-32,1315.12,0.11883,31
+TECH-000322,Mobile & Tablets,Smartphones,Brand-15,803.08,0.06434,17
+TECH-000323,Mobile & Tablets,Chargers,Brand-79,1529.76,0.01018,17
+TECH-000324,Mobile & Tablets,Smartphones,Brand-38,228.09,0.04947,24
+TECH-000325,Mobile & Tablets,Smartphones,Brand-46,1016.99,0.03197,15
+TECH-000326,Mobile & Tablets,Chargers,Brand-38,947.89,0.04573,3
+TECH-000327,Mobile & Tablets,Tablets,Brand-39,690.39,0.05462,12
+TECH-000328,Mobile & Tablets,Tablets,Brand-09,1087.94,0.03433,30
+TECH-000329,Mobile & Tablets,Chargers,Brand-22,368.13,0.08025,8
+TECH-000330,Mobile & Tablets,Tablets,Brand-52,619.11,0.09372,25
+TECH-000331,Mobile & Tablets,Smartphones,Brand-17,120.37,0.04732,28
+TECH-000332,Mobile & Tablets,Wearables,Brand-68,197.88,0.17902,32
+TECH-000333,Mobile & Tablets,Chargers,Brand-75,479.29,0.10197,14
+TECH-000334,Mobile & Tablets,Smartphones,Brand-38,659.4,0.03049,9
+TECH-000335,Mobile & Tablets,Chargers,Brand-08,223.68,0.02293,6
+TECH-000336,Mobile & Tablets,Tablets,Brand-07,200.3,0.0372,7
+TECH-000337,Mobile & Tablets,Tablets,Brand-29,304.73,0.03154,20
+TECH-000338,Mobile & Tablets,Tablets,Brand-75,259.24,0.04178,23
+TECH-000339,Mobile & Tablets,Smartphones,Brand-75,1590.02,0.00881,27
+TECH-000340,Mobile & Tablets,Smartphones,Brand-37,167.83,0.02513,23
+TECH-000341,Mobile & Tablets,Chargers,Brand-61,1432.01,0.15048,25
+TECH-000342,Mobile & Tablets,Wearables,Brand-36,2178.84,0.08665,4
+TECH-000343,Mobile & Tablets,Tablets,Brand-76,307.89,0.0889,33
+TECH-000344,Mobile & Tablets,Chargers,Brand-65,196.95,0.02533,35
+TECH-000345,Mobile & Tablets,Tablets,Brand-78,504.44,0.06324,29
+TECH-000346,Mobile & Tablets,Tablets,Brand-38,657.45,0.0896,7
+TECH-000347,Mobile & Tablets,Chargers,Brand-09,210.5,0.14901,4
+TECH-000348,Mobile & Tablets,Wearables,Brand-54,340.62,0.12608,16
+TECH-000349,Mobile & Tablets,Tablets,Brand-75,756.84,0.01617,27
+TECH-000350,Mobile & Tablets,Tablets,Brand-22,312.69,0.1771,17
+TECH-000351,Mobile & Tablets,Tablets,Brand-53,459.8,0.03525,15
+TECH-000352,Mobile & Tablets,Tablets,Brand-06,328.04,0.20792,15
+TECH-000353,Mobile & Tablets,Wearables,Brand-58,194.52,0.06374,31
+TECH-000354,Mobile & Tablets,Smartphones,Brand-61,616.56,0.05468,27
+TECH-000355,Mobile & Tablets,Chargers,Brand-75,1329.28,0.0949,6
+TECH-000356,Mobile & Tablets,Wearables,Brand-53,139.83,0.04536,34
+TECH-000357,Mobile & Tablets,Chargers,Brand-47,1763.16,0.06043,23
+TECH-000358,Mobile & Tablets,Smartphones,Brand-74,868.39,0.05079,21
+TECH-000359,Mobile & Tablets,Smartphones,Brand-69,1043.16,0.01394,9
+TECH-000360,Mobile & Tablets,Tablets,Brand-46,121.93,0.02286,28
+TECH-000361,Gaming,Gaming Accessories,Brand-30,773.11,0.14789,4
+TECH-000362,Gaming,Consoles,Brand-35,95.72,0.01764,28
+TECH-000363,Gaming,Consoles,Brand-78,285.67,0.02628,29
+TECH-000364,Gaming,Gaming Accessories,Brand-75,103.55,0.08491,22
+TECH-000365,Gaming,Consoles,Brand-09,178.32,0.12715,19
+TECH-000366,Gaming,Controllers,Brand-52,309.82,0.03987,35
+TECH-000367,Gaming,Gaming Accessories,Brand-30,206.54,0.06361,7
+TECH-000368,Gaming,Consoles,Brand-18,605.5,0.10928,30
+TECH-000369,Gaming,Gaming Accessories,Brand-70,145.18,0.07059,34
+TECH-000370,Gaming,Controllers,Brand-35,231.15,0.04725,25
+TECH-000371,Gaming,Consoles,Brand-31,419.19,0.02652,7
+TECH-000372,Gaming,Consoles,Brand-77,229.84,0.02603,20
+TECH-000373,Gaming,Controllers,Brand-16,90.06,0.02113,9
+TECH-000374,Gaming,Consoles,Brand-16,943.72,0.10991,16
+TECH-000375,Gaming,Consoles,Brand-07,1021.12,0.1312,35
+TECH-000376,Gaming,Gaming Accessories,Brand-29,379.61,0.11117,17
+TECH-000377,Gaming,Consoles,Brand-43,66.6,0.03885,18
+TECH-000378,Gaming,Gaming Accessories,Brand-17,67.48,0.15799,26
+TECH-000379,Gaming,Controllers,Brand-04,829.55,0.12247,28
+TECH-000380,Gaming,Gaming Accessories,Brand-23,84.45,0.32389,4
+TECH-000381,Gaming,Gaming Accessories,Brand-43,94.39,0.05671,31
+TECH-000382,Gaming,Controllers,Brand-64,190.53,0.15803,17
+TECH-000383,Gaming,Consoles,Brand-25,1004.43,0.06216,19
+TECH-000384,Gaming,Consoles,Brand-16,991.72,0.20032,6
+TECH-000385,Gaming,Controllers,Brand-67,470.25,0.14842,23
+TECH-000386,Gaming,Gaming Accessories,Brand-51,932.98,0.10622,7
+TECH-000387,Gaming,Controllers,Brand-44,293.41,0.10076,10
+TECH-000388,Gaming,Gaming Accessories,Brand-62,466.16,0.06501,18
+TECH-000389,Gaming,Consoles,Brand-29,184.58,0.08743,6
+TECH-000390,Gaming,Consoles,Brand-46,75.16,0.04225,28
+TECH-000391,Gaming,Gaming Accessories,Brand-49,899.15,0.05528,13
+TECH-000392,Gaming,Consoles,Brand-23,109.18,0.12609,35
+TECH-000393,Gaming,Controllers,Brand-75,268.95,0.02961,4
+TECH-000394,Gaming,Consoles,Brand-29,69.21,0.05734,8
+TECH-000395,Gaming,Consoles,Brand-46,105.84,0.09823,11
+TECH-000396,Gaming,Controllers,Brand-64,370.62,0.06043,9
+TECH-000397,Gaming,Controllers,Brand-70,361.88,0.20254,7
+TECH-000398,Gaming,Controllers,Brand-38,78.09,0.1673,10
+TECH-000399,Gaming,Gaming Accessories,Brand-31,939.27,0.06987,7
+TECH-000400,Gaming,Controllers,Brand-50,102.11,0.09309,13
+TECH-000401,Gaming,Consoles,Brand-35,424.74,0.15859,28
+TECH-000402,Gaming,Gaming Accessories,Brand-58,98.06,0.04185,33
+TECH-000403,Gaming,Controllers,Brand-40,81.98,0.0969,4
+TECH-000404,Gaming,Controllers,Brand-23,213.68,0.03328,35
+TECH-000405,Gaming,Gaming Accessories,Brand-34,240.94,0.10592,27
+TECH-000406,Gaming,Controllers,Brand-58,116.45,0.10067,24
+TECH-000407,Gaming,Consoles,Brand-38,1042.03,0.06552,12
+TECH-000408,Gaming,Controllers,Brand-65,71.51,0.07574,30
+TECH-000409,Gaming,Gaming Accessories,Brand-35,583.04,0.07525,9
+TECH-000410,Gaming,Gaming Accessories,Brand-25,376.13,0.10567,14
+TECH-000411,Gaming,Gaming Accessories,Brand-77,423.51,0.04418,22
+TECH-000412,Gaming,Controllers,Brand-30,636.88,0.03236,19
+TECH-000413,Gaming,Controllers,Brand-18,228.49,0.02288,14
+TECH-000414,Gaming,Consoles,Brand-30,106.91,0.01605,23
+TECH-000415,Gaming,Gaming Accessories,Brand-22,809.76,0.36951,6
+TECH-000416,Gaming,Gaming Accessories,Brand-23,94.02,0.11296,9
+TECH-000417,Gaming,Consoles,Brand-71,279.83,0.10361,8
+TECH-000418,Gaming,Gaming Accessories,Brand-61,99.87,0.0304,14
+TECH-000419,Gaming,Controllers,Brand-22,92.13,0.05242,15
+TECH-000420,Gaming,Consoles,Brand-67,297.33,0.06334,26
+TECH-000421,Gaming,Consoles,Brand-63,243.18,0.03569,6
+TECH-000422,Gaming,Gaming Accessories,Brand-36,221.0,0.05211,30
+TECH-000423,Gaming,Consoles,Brand-15,171.37,0.07015,14
+TECH-000424,Gaming,Controllers,Brand-73,120.92,0.34422,27
+TECH-000425,Gaming,Controllers,Brand-11,132.67,0.12123,26
+TECH-000426,Gaming,Consoles,Brand-73,175.64,0.09506,10
+TECH-000427,Gaming,Controllers,Brand-40,897.37,0.06511,3
+TECH-000428,Gaming,Gaming Accessories,Brand-38,1096.26,0.06903,23
+TECH-000429,Gaming,Controllers,Brand-64,843.22,0.17766,28
+TECH-000430,Gaming,Consoles,Brand-47,62.82,0.12742,18
+TECH-000431,Gaming,Controllers,Brand-46,196.22,0.16563,24
+TECH-000432,Gaming,Gaming Accessories,Brand-58,82.3,0.14012,10
+TECH-000433,Gaming,Gaming Accessories,Brand-80,706.6,0.24344,6
+TECH-000434,Gaming,Gaming Accessories,Brand-11,149.71,0.07575,16
+TECH-000435,Gaming,Controllers,Brand-76,349.99,0.02267,35
+TECH-000436,Gaming,Controllers,Brand-18,142.05,0.02644,8
+TECH-000437,Gaming,Controllers,Brand-76,71.02,0.0628,4
+TECH-000438,Gaming,Gaming Accessories,Brand-54,435.35,0.14239,9
+TECH-000439,Gaming,Gaming Accessories,Brand-22,636.63,0.06161,28
+TECH-000440,Gaming,Consoles,Brand-80,430.79,0.04152,29
+TECH-000441,Gaming,Controllers,Brand-78,133.99,0.09181,3
+TECH-000442,Gaming,Controllers,Brand-56,211.12,0.06974,11
+TECH-000443,Gaming,Controllers,Brand-31,566.48,0.02869,30
+TECH-000444,Gaming,Consoles,Brand-46,60.76,0.01659,21
+TECH-000445,Gaming,Consoles,Brand-17,67.14,0.07318,27
+TECH-000446,Gaming,Gaming Accessories,Brand-12,77.74,0.02543,16
+TECH-000447,Gaming,Consoles,Brand-16,176.81,0.0402,21
+TECH-000448,Gaming,Controllers,Brand-60,241.98,0.07209,31
+TECH-000449,Gaming,Consoles,Brand-79,446.99,0.11317,24
+TECH-000450,Gaming,Controllers,Brand-06,880.16,0.03788,11
+TECH-000451,Gaming,Gaming Accessories,Brand-08,538.72,0.20307,7
+TECH-000452,Gaming,Consoles,Brand-33,102.88,0.11779,18
+TECH-000453,Gaming,Consoles,Brand-73,607.81,0.06197,24
+TECH-000454,Gaming,Consoles,Brand-10,133.18,0.08646,11
+TECH-000455,Gaming,Controllers,Brand-33,934.11,0.66602,16
+TECH-000456,Gaming,Gaming Accessories,Brand-21,191.62,0.12382,4
+TECH-000457,Gaming,Controllers,Brand-63,385.19,0.19046,15
+TECH-000458,Gaming,Gaming Accessories,Brand-20,713.13,0.25677,30
+TECH-000459,Gaming,Gaming Accessories,Brand-70,69.5,0.03395,6
+TECH-000460,Gaming,Controllers,Brand-49,547.23,0.10017,7
+TECH-000461,Gaming,Consoles,Brand-59,919.85,0.16471,4
+TECH-000462,Gaming,Gaming Accessories,Brand-79,278.26,0.11736,27
+TECH-000463,Gaming,Controllers,Brand-24,530.6,0.13031,35
+TECH-000464,Gaming,Consoles,Brand-54,259.06,0.18964,19
+TECH-000465,Gaming,Gaming Accessories,Brand-63,189.35,0.05673,29
+TECH-000466,Gaming,Consoles,Brand-24,511.16,0.06891,25
+TECH-000467,Gaming,Controllers,Brand-64,103.83,0.02301,3
+TECH-000468,Gaming,Gaming Accessories,Brand-13,866.22,0.037,35
+TECH-000469,Gaming,Controllers,Brand-38,384.04,0.19265,10
+TECH-000470,Gaming,Consoles,Brand-50,199.1,0.10009,31
+TECH-000471,Gaming,Controllers,Brand-31,593.37,0.02585,18
+TECH-000472,Gaming,Gaming Accessories,Brand-20,144.14,0.02554,28
+TECH-000473,Gaming,Consoles,Brand-53,350.05,0.04844,34
+TECH-000474,Gaming,Consoles,Brand-74,113.83,0.05547,26
+TECH-000475,Gaming,Controllers,Brand-05,253.64,0.12954,30
+TECH-000476,Gaming,Gaming Accessories,Brand-68,65.64,0.15319,16
+TECH-000477,Gaming,Controllers,Brand-60,69.57,0.07306,20
+TECH-000478,Gaming,Gaming Accessories,Brand-59,525.55,0.03324,32
+TECH-000479,Gaming,Controllers,Brand-63,281.39,0.45159,29
+TECH-000480,Gaming,Consoles,Brand-28,64.94,0.05727,34
+TECH-000481,Audio,Speakers,Brand-60,243.82,0.10129,6
+TECH-000482,Audio,Speakers,Brand-05,125.18,0.17866,24
+TECH-000483,Audio,Microphones,Brand-65,602.6,0.01659,35
+TECH-000484,Audio,Speakers,Brand-22,41.44,0.09357,35
+TECH-000485,Audio,Microphones,Brand-27,680.29,0.13216,12
+TECH-000486,Audio,Headphones,Brand-15,34.52,0.053,6
+TECH-000487,Audio,Headphones,Brand-06,867.77,0.09163,20
+TECH-000488,Audio,Microphones,Brand-07,199.97,0.08775,28
+TECH-000489,Audio,Headphones,Brand-52,590.03,0.0732,33
+TECH-000490,Audio,Microphones,Brand-57,124.23,0.03189,14
+TECH-000491,Audio,Speakers,Brand-64,45.93,0.09254,16
+TECH-000492,Audio,Headphones,Brand-64,60.44,0.03322,30
+TECH-000493,Audio,Speakers,Brand-69,292.17,0.05638,32
+TECH-000494,Audio,Microphones,Brand-61,75.29,0.0489,10
+TECH-000495,Audio,Headphones,Brand-24,651.42,0.05684,11
+TECH-000496,Audio,Headphones,Brand-23,182.21,0.43713,23
+TECH-000497,Audio,Microphones,Brand-11,233.54,0.03662,23
+TECH-000498,Audio,Microphones,Brand-49,288.57,0.04005,5
+TECH-000499,Audio,Speakers,Brand-07,108.27,0.15662,13
+TECH-000500,Audio,Speakers,Brand-62,358.2,0.06828,10
+TECH-000501,Audio,Headphones,Brand-61,176.75,0.03361,20
+TECH-000502,Audio,Speakers,Brand-58,230.36,0.03239,33
+TECH-000503,Audio,Speakers,Brand-49,166.22,0.24479,6
+TECH-000504,Audio,Headphones,Brand-54,158.67,0.04208,18
+TECH-000505,Audio,Speakers,Brand-38,146.55,0.18983,19
+TECH-000506,Audio,Speakers,Brand-35,47.8,0.02588,10
+TECH-000507,Audio,Speakers,Brand-35,25.05,0.06878,20
+TECH-000508,Audio,Microphones,Brand-18,28.05,0.07678,21
+TECH-000509,Audio,Microphones,Brand-14,728.68,0.08301,9
+TECH-000510,Audio,Headphones,Brand-25,249.12,0.09129,16
+TECH-000511,Audio,Headphones,Brand-73,57.14,0.08538,8
+TECH-000512,Audio,Microphones,Brand-29,525.26,0.02062,35
+TECH-000513,Audio,Speakers,Brand-21,69.89,0.09655,24
+TECH-000514,Audio,Speakers,Brand-01,879.35,0.12102,35
+TECH-000515,Audio,Microphones,Brand-69,246.87,0.14862,13
+TECH-000516,Audio,Headphones,Brand-54,166.15,0.13875,30
+TECH-000517,Audio,Headphones,Brand-79,120.9,0.04545,33
+TECH-000518,Audio,Microphones,Brand-77,437.09,0.03821,11
+TECH-000519,Audio,Headphones,Brand-45,177.7,0.091,21
+TECH-000520,Audio,Speakers,Brand-55,108.0,0.04466,27
+TECH-000521,Audio,Speakers,Brand-11,81.77,0.16083,20
+TECH-000522,Audio,Microphones,Brand-05,123.73,0.08745,10
+TECH-000523,Audio,Headphones,Brand-02,182.01,0.13751,6
+TECH-000524,Audio,Headphones,Brand-72,262.23,0.13858,12
+TECH-000525,Audio,Microphones,Brand-47,30.44,0.07565,3
+TECH-000526,Audio,Microphones,Brand-42,43.63,0.13694,23
+TECH-000527,Audio,Speakers,Brand-06,122.22,0.17855,23
+TECH-000528,Audio,Microphones,Brand-44,26.01,0.13922,8
+TECH-000529,Audio,Microphones,Brand-13,179.11,0.16002,29
+TECH-000530,Audio,Speakers,Brand-16,335.72,0.03969,22
+TECH-000531,Audio,Speakers,Brand-25,146.84,0.31417,28
+TECH-000532,Audio,Speakers,Brand-59,55.87,0.2378,4
+TECH-000533,Audio,Speakers,Brand-02,319.97,0.02012,20
+TECH-000534,Audio,Speakers,Brand-51,222.8,0.02776,28
+TECH-000535,Audio,Headphones,Brand-09,320.31,0.0486,23
+TECH-000536,Audio,Speakers,Brand-15,60.27,0.05619,4
+TECH-000537,Audio,Headphones,Brand-34,127.61,0.06178,7
+TECH-000538,Audio,Microphones,Brand-35,689.59,0.13185,9
+TECH-000539,Audio,Headphones,Brand-74,26.65,0.03703,19
+TECH-000540,Audio,Headphones,Brand-58,384.97,0.11687,35
+TECH-000541,Audio,Headphones,Brand-45,810.32,0.12708,5
+TECH-000542,Audio,Microphones,Brand-76,225.55,0.05481,23
+TECH-000543,Audio,Speakers,Brand-13,194.04,0.02972,26
+TECH-000544,Audio,Headphones,Brand-15,341.74,0.19256,31
+TECH-000545,Audio,Speakers,Brand-25,155.38,0.05613,7
+TECH-000546,Audio,Microphones,Brand-78,93.8,0.02477,8
+TECH-000547,Audio,Speakers,Brand-76,131.81,0.21677,6
+TECH-000548,Audio,Headphones,Brand-53,544.1,0.037,15
+TECH-000549,Audio,Speakers,Brand-50,59.44,0.03412,7
+TECH-000550,Audio,Headphones,Brand-52,299.46,0.06498,35
+TECH-000551,Audio,Microphones,Brand-54,34.32,0.04439,13
+TECH-000552,Audio,Headphones,Brand-61,137.3,0.10192,27
+TECH-000553,Audio,Headphones,Brand-68,83.06,0.09974,13
+TECH-000554,Audio,Microphones,Brand-65,123.78,0.0695,34
+TECH-000555,Audio,Speakers,Brand-71,37.87,0.05386,12
+TECH-000556,Audio,Headphones,Brand-15,43.21,0.12112,25
+TECH-000557,Audio,Speakers,Brand-12,69.82,0.06265,25
+TECH-000558,Audio,Speakers,Brand-22,162.23,0.0921,12
+TECH-000559,Audio,Headphones,Brand-30,226.0,0.14868,28
+TECH-000560,Audio,Headphones,Brand-37,26.27,0.12143,11
+TECH-000561,Audio,Microphones,Brand-65,102.62,0.08735,30
+TECH-000562,Audio,Speakers,Brand-12,209.72,0.09853,3
+TECH-000563,Audio,Microphones,Brand-34,86.02,0.03208,6
+TECH-000564,Audio,Microphones,Brand-26,732.16,0.17113,3
+TECH-000565,Audio,Microphones,Brand-23,386.11,0.1063,19
+TECH-000566,Audio,Speakers,Brand-79,698.23,0.06169,35
+TECH-000567,Audio,Microphones,Brand-44,123.14,0.1024,29
+TECH-000568,Audio,Speakers,Brand-16,861.03,0.03838,3
+TECH-000569,Audio,Speakers,Brand-26,512.11,0.03437,7
+TECH-000570,Audio,Microphones,Brand-02,137.09,0.0958,7
+TECH-000571,Audio,Headphones,Brand-08,152.2,0.12986,3
+TECH-000572,Audio,Microphones,Brand-79,151.3,0.09379,35
+TECH-000573,Audio,Microphones,Brand-69,152.46,0.0296,7
+TECH-000574,Audio,Headphones,Brand-70,536.19,0.06054,15
+TECH-000575,Audio,Headphones,Brand-15,827.39,0.13732,9
+TECH-000576,Audio,Headphones,Brand-46,101.8,0.06122,9
+TECH-000577,Audio,Speakers,Brand-54,47.88,0.1056,19
+TECH-000578,Audio,Speakers,Brand-25,87.27,0.0493,26
+TECH-000579,Audio,Headphones,Brand-69,91.25,0.13742,11
+TECH-000580,Audio,Headphones,Brand-35,629.15,0.14836,14
+TECH-000581,Audio,Speakers,Brand-10,147.13,0.66839,25
+TECH-000582,Audio,Microphones,Brand-24,39.94,0.0599,29
+TECH-000583,Audio,Headphones,Brand-57,219.73,0.03889,25
+TECH-000584,Audio,Microphones,Brand-43,85.01,0.11227,8
+TECH-000585,Audio,Microphones,Brand-15,168.98,0.17106,14
+TECH-000586,Audio,Headphones,Brand-49,694.5,0.06676,11
+TECH-000587,Audio,Microphones,Brand-20,36.85,0.07075,30
+TECH-000588,Audio,Headphones,Brand-22,68.03,0.08332,9
+TECH-000589,Audio,Microphones,Brand-28,99.4,0.0442,13
+TECH-000590,Audio,Headphones,Brand-19,27.36,0.09574,9
+TECH-000591,Audio,Speakers,Brand-75,870.84,0.07975,29
+TECH-000592,Audio,Speakers,Brand-03,77.18,0.0983,28
+TECH-000593,Audio,Speakers,Brand-72,515.09,0.15401,7
+TECH-000594,Audio,Microphones,Brand-62,449.72,0.04786,13
+TECH-000595,Audio,Microphones,Brand-80,35.06,0.10275,4
+TECH-000596,Audio,Headphones,Brand-11,262.56,0.06984,4
+TECH-000597,Audio,Microphones,Brand-49,438.3,0.04018,14
+TECH-000598,Audio,Headphones,Brand-79,67.2,0.12211,16
+TECH-000599,Audio,Speakers,Brand-22,124.59,0.1215,31
+TECH-000600,Audio,Speakers,Brand-15,584.21,0.09972,11
+TECH-000601,Audio,Microphones,Brand-27,115.05,0.08818,4
+TECH-000602,Audio,Speakers,Brand-30,62.88,0.09816,19
+TECH-000603,Audio,Speakers,Brand-46,88.24,0.11577,18
+TECH-000604,Audio,Microphones,Brand-54,62.73,0.06506,35
+TECH-000605,Audio,Speakers,Brand-68,801.32,0.06632,33
+TECH-000606,Audio,Speakers,Brand-19,45.97,0.21147,30
+TECH-000607,Audio,Headphones,Brand-75,64.26,0.59848,14
+TECH-000608,Audio,Speakers,Brand-21,331.21,0.04333,4
+TECH-000609,Audio,Headphones,Brand-06,465.3,0.09362,12
+TECH-000610,Audio,Headphones,Brand-31,268.94,0.03937,6
+TECH-000611,Audio,Headphones,Brand-15,617.18,0.10852,6
+TECH-000612,Audio,Speakers,Brand-40,327.69,0.05867,17
+TECH-000613,Audio,Microphones,Brand-80,36.31,0.12961,13
+TECH-000614,Audio,Microphones,Brand-62,140.82,0.20966,33
+TECH-000615,Audio,Speakers,Brand-75,37.62,0.05019,14
+TECH-000616,Audio,Headphones,Brand-55,89.27,0.06884,17
+TECH-000617,Audio,Speakers,Brand-72,49.4,0.08865,18
+TECH-000618,Audio,Microphones,Brand-48,31.8,0.06528,4
+TECH-000619,Audio,Speakers,Brand-53,84.25,0.02234,29
+TECH-000620,Audio,Microphones,Brand-33,365.47,0.07824,31
+TECH-000621,Audio,Microphones,Brand-30,78.74,0.12682,18
+TECH-000622,Audio,Headphones,Brand-38,31.07,0.08771,15
+TECH-000623,Audio,Headphones,Brand-16,99.67,0.07502,13
+TECH-000624,Audio,Speakers,Brand-20,100.47,0.05792,14
+TECH-000625,Audio,Headphones,Brand-31,397.36,0.13202,11
+TECH-000626,TV & Home Entertainment,Soundbars,Brand-10,1130.23,0.07634,33
+TECH-000627,TV & Home Entertainment,Soundbars,Brand-35,296.24,0.09841,20
+TECH-000628,TV & Home Entertainment,Soundbars,Brand-02,940.43,0.02985,6
+TECH-000629,TV & Home Entertainment,Soundbars,Brand-61,360.42,0.05191,5
+TECH-000630,TV & Home Entertainment,Soundbars,Brand-48,3084.79,0.03204,23
+TECH-000631,TV & Home Entertainment,Streaming,Brand-68,2213.76,0.02524,4
+TECH-000632,TV & Home Entertainment,TVs,Brand-57,1247.7,0.26878,10
+TECH-000633,TV & Home Entertainment,Streaming,Brand-34,1628.76,0.02564,32
+TECH-000634,TV & Home Entertainment,Streaming,Brand-25,1911.49,0.02627,9
+TECH-000635,TV & Home Entertainment,Soundbars,Brand-62,3255.8,0.02909,12
+TECH-000636,TV & Home Entertainment,TVs,Brand-14,4151.0,0.02042,26
+TECH-000637,TV & Home Entertainment,Streaming,Brand-24,608.27,0.03563,5
+TECH-000638,TV & Home Entertainment,Soundbars,Brand-72,283.23,0.12894,3
+TECH-000639,TV & Home Entertainment,TVs,Brand-61,3881.82,0.09057,10
+TECH-000640,TV & Home Entertainment,Streaming,Brand-08,881.88,0.07075,13
+TECH-000641,TV & Home Entertainment,TVs,Brand-48,869.26,0.08283,23
+TECH-000642,TV & Home Entertainment,Soundbars,Brand-32,313.89,0.04841,15
+TECH-000643,TV & Home Entertainment,TVs,Brand-23,691.75,0.08633,6
+TECH-000644,TV & Home Entertainment,Soundbars,Brand-50,1049.34,0.07518,33
+TECH-000645,TV & Home Entertainment,TVs,Brand-33,303.4,0.10714,12
+TECH-000646,TV & Home Entertainment,TVs,Brand-27,4321.91,0.21662,9
+TECH-000647,TV & Home Entertainment,Streaming,Brand-40,1312.25,0.13557,8
+TECH-000648,TV & Home Entertainment,Streaming,Brand-25,2727.42,0.0775,7
+TECH-000649,TV & Home Entertainment,TVs,Brand-70,1835.6,0.2871,21
+TECH-000650,TV & Home Entertainment,Streaming,Brand-26,305.3,0.12671,8
+TECH-000651,TV & Home Entertainment,Soundbars,Brand-24,2049.41,0.12887,3
+TECH-000652,TV & Home Entertainment,TVs,Brand-57,3024.63,0.03866,30
+TECH-000653,TV & Home Entertainment,Soundbars,Brand-05,267.77,0.02935,27
+TECH-000654,TV & Home Entertainment,TVs,Brand-62,1219.47,0.03905,17
+TECH-000655,TV & Home Entertainment,TVs,Brand-41,1027.17,0.14112,16
+TECH-000656,TV & Home Entertainment,TVs,Brand-76,2758.67,0.14925,4
+TECH-000657,TV & Home Entertainment,TVs,Brand-54,3239.9,0.07252,28
+TECH-000658,TV & Home Entertainment,TVs,Brand-05,838.23,0.04585,15
+TECH-000659,TV & Home Entertainment,Streaming,Brand-27,950.96,0.1266,28
+TECH-000660,TV & Home Entertainment,TVs,Brand-04,718.08,0.01127,7
+TECH-000661,TV & Home Entertainment,Streaming,Brand-11,1424.83,0.11442,34
+TECH-000662,TV & Home Entertainment,Soundbars,Brand-35,496.72,0.05437,7
+TECH-000663,TV & Home Entertainment,TVs,Brand-61,286.58,0.40856,11
+TECH-000664,TV & Home Entertainment,TVs,Brand-09,2172.57,0.16163,5
+TECH-000665,TV & Home Entertainment,Soundbars,Brand-29,2223.41,0.04863,13
+TECH-000666,TV & Home Entertainment,Streaming,Brand-78,4387.55,0.03385,11
+TECH-000667,TV & Home Entertainment,Streaming,Brand-45,357.69,0.08905,10
+TECH-000668,TV & Home Entertainment,Soundbars,Brand-38,2204.21,0.02373,32
+TECH-000669,TV & Home Entertainment,Streaming,Brand-45,510.89,0.07034,31
+TECH-000670,TV & Home Entertainment,TVs,Brand-44,3696.44,0.02715,25
+TECH-000671,TV & Home Entertainment,TVs,Brand-43,834.22,0.34483,14
+TECH-000672,TV & Home Entertainment,TVs,Brand-79,495.52,0.02949,20
+TECH-000673,TV & Home Entertainment,Soundbars,Brand-10,3691.29,0.04692,27
+TECH-000674,TV & Home Entertainment,Soundbars,Brand-13,330.84,0.00962,32
+TECH-000675,TV & Home Entertainment,TVs,Brand-56,304.84,0.05744,11
+TECH-000676,TV & Home Entertainment,Soundbars,Brand-72,2738.76,0.01847,26
+TECH-000677,TV & Home Entertainment,Soundbars,Brand-56,634.92,0.0358,4
+TECH-000678,TV & Home Entertainment,Streaming,Brand-34,1705.59,0.05393,17
+TECH-000679,TV & Home Entertainment,Streaming,Brand-13,4469.76,0.01686,25
+TECH-000680,TV & Home Entertainment,Streaming,Brand-68,1005.07,0.04052,21
+TECH-000681,TV & Home Entertainment,Soundbars,Brand-47,804.3,0.08511,14
+TECH-000682,TV & Home Entertainment,Streaming,Brand-16,2004.51,0.03371,24
+TECH-000683,TV & Home Entertainment,Soundbars,Brand-44,1521.19,0.02986,28
+TECH-000684,TV & Home Entertainment,TVs,Brand-68,550.59,0.0101,20
+TECH-000685,TV & Home Entertainment,TVs,Brand-08,1779.65,0.17322,9
+TECH-000686,TV & Home Entertainment,TVs,Brand-72,2086.08,0.14796,30
+TECH-000687,TV & Home Entertainment,TVs,Brand-28,1381.21,0.08681,30
+TECH-000688,TV & Home Entertainment,Soundbars,Brand-30,2022.57,0.17003,20
+TECH-000689,TV & Home Entertainment,Soundbars,Brand-12,289.19,0.12602,8
+TECH-000690,TV & Home Entertainment,Streaming,Brand-31,3829.11,0.20684,19
+TECH-000691,TV & Home Entertainment,TVs,Brand-28,339.38,0.02676,31
+TECH-000692,TV & Home Entertainment,Streaming,Brand-65,2331.55,0.02745,29
+TECH-000693,TV & Home Entertainment,TVs,Brand-05,799.34,0.05074,33
+TECH-000694,TV & Home Entertainment,Soundbars,Brand-80,1130.76,0.09488,21
+TECH-000695,TV & Home Entertainment,Soundbars,Brand-40,2670.39,0.04249,23
+TECH-000696,TV & Home Entertainment,Soundbars,Brand-40,3900.06,0.03789,30
+TECH-000697,TV & Home Entertainment,Streaming,Brand-76,291.66,0.0307,4
+TECH-000698,TV & Home Entertainment,Streaming,Brand-71,1600.38,0.03604,18
+TECH-000699,TV & Home Entertainment,TVs,Brand-08,353.09,0.0225,13
+TECH-000700,TV & Home Entertainment,Soundbars,Brand-02,381.07,0.03359,10
+TECH-000701,TV & Home Entertainment,Streaming,Brand-14,465.57,0.14436,29
+TECH-000702,TV & Home Entertainment,Streaming,Brand-24,1527.36,0.04078,33
+TECH-000703,TV & Home Entertainment,TVs,Brand-73,3503.87,0.02898,11
+TECH-000704,TV & Home Entertainment,Streaming,Brand-50,1501.04,0.09643,24
+TECH-000705,TV & Home Entertainment,TVs,Brand-77,262.2,0.02954,8
+TECH-000706,TV & Home Entertainment,Soundbars,Brand-27,743.93,0.0513,3
+TECH-000707,TV & Home Entertainment,TVs,Brand-35,1082.93,0.15021,30
+TECH-000708,TV & Home Entertainment,TVs,Brand-71,1148.56,0.10019,15
+TECH-000709,TV & Home Entertainment,Streaming,Brand-26,412.11,0.03218,21
+TECH-000710,TV & Home Entertainment,Streaming,Brand-09,1058.46,0.01149,24
+TECH-000711,TV & Home Entertainment,Streaming,Brand-56,570.13,0.08295,10
+TECH-000712,TV & Home Entertainment,TVs,Brand-70,955.07,0.13387,4
+TECH-000713,TV & Home Entertainment,TVs,Brand-60,1775.84,0.07213,25
+TECH-000714,TV & Home Entertainment,Streaming,Brand-39,785.43,0.19037,4
+TECH-000715,TV & Home Entertainment,TVs,Brand-80,1660.12,0.0609,24
+TECH-000716,TV & Home Entertainment,Streaming,Brand-39,2191.09,0.08308,30
+TECH-000717,TV & Home Entertainment,TVs,Brand-56,1500.04,0.201,33
+TECH-000718,TV & Home Entertainment,TVs,Brand-31,3635.39,0.01524,3
+TECH-000719,TV & Home Entertainment,Soundbars,Brand-16,312.08,0.05297,22
+TECH-000720,TV & Home Entertainment,Streaming,Brand-17,657.13,0.12733,8
+TECH-000721,TV & Home Entertainment,Soundbars,Brand-62,799.88,0.06186,28
+TECH-000722,TV & Home Entertainment,Streaming,Brand-66,358.19,0.02988,12
+TECH-000723,TV & Home Entertainment,Streaming,Brand-33,323.09,0.08776,21
+TECH-000724,TV & Home Entertainment,Soundbars,Brand-67,820.56,0.09821,25
+TECH-000725,TV & Home Entertainment,Streaming,Brand-03,2206.67,0.0445,18
+TECH-000726,Smart Home,Lighting,Brand-63,54.26,0.01663,24
+TECH-000727,Smart Home,Smart Devices,Brand-66,479.8,0.01241,13
+TECH-000728,Smart Home,Smart Devices,Brand-11,61.7,0.10196,19
+TECH-000729,Smart Home,Lighting,Brand-66,440.33,0.07213,14
+TECH-000730,Smart Home,Smart Devices,Brand-29,611.83,0.126,10
+TECH-000731,Smart Home,Security,Brand-34,167.72,0.07644,14
+TECH-000732,Smart Home,Lighting,Brand-54,65.39,0.08831,10
+TECH-000733,Smart Home,Smart Devices,Brand-72,130.78,0.05284,26
+TECH-000734,Smart Home,Lighting,Brand-20,104.28,0.13863,18
+TECH-000735,Smart Home,Lighting,Brand-16,388.02,0.11184,30
+TECH-000736,Smart Home,Smart Devices,Brand-23,169.77,0.11398,31
+TECH-000737,Smart Home,Lighting,Brand-59,471.82,0.06961,3
+TECH-000738,Smart Home,Lighting,Brand-06,419.5,0.07813,35
+TECH-000739,Smart Home,Lighting,Brand-60,376.53,0.03081,33
+TECH-000740,Smart Home,Smart Devices,Brand-33,93.05,0.11764,21
+TECH-000741,Smart Home,Security,Brand-68,53.05,0.05229,33
+TECH-000742,Smart Home,Lighting,Brand-15,56.74,0.02725,19
+TECH-000743,Smart Home,Lighting,Brand-06,493.61,0.02137,15
+TECH-000744,Smart Home,Lighting,Brand-46,193.6,0.042,17
+TECH-000745,Smart Home,Security,Brand-47,120.46,0.0554,7
+TECH-000746,Smart Home,Lighting,Brand-56,381.48,0.03403,27
+TECH-000747,Smart Home,Lighting,Brand-69,360.17,0.06487,5
+TECH-000748,Smart Home,Lighting,Brand-63,64.69,0.16009,27
+TECH-000749,Smart Home,Security,Brand-21,234.19,0.05944,8
+TECH-000750,Smart Home,Smart Devices,Brand-05,89.07,0.1266,31
+TECH-000751,Smart Home,Security,Brand-14,461.3,0.13288,20
+TECH-000752,Smart Home,Security,Brand-75,92.71,0.03655,31
+TECH-000753,Smart Home,Security,Brand-32,147.54,0.02772,21
+TECH-000754,Smart Home,Smart Devices,Brand-41,119.07,0.18148,32
+TECH-000755,Smart Home,Lighting,Brand-52,44.11,0.31194,5
+TECH-000756,Smart Home,Security,Brand-67,57.45,0.14067,7
+TECH-000757,Smart Home,Security,Brand-41,53.16,0.03653,16
+TECH-000758,Smart Home,Security,Brand-42,159.68,0.07701,19
+TECH-000759,Smart Home,Smart Devices,Brand-33,81.67,0.04338,11
+TECH-000760,Smart Home,Smart Devices,Brand-25,341.62,0.04178,7
+TECH-000761,Smart Home,Smart Devices,Brand-01,489.91,0.03474,9
+TECH-000762,Smart Home,Lighting,Brand-45,76.11,0.079,11
+TECH-000763,Smart Home,Security,Brand-43,45.78,0.17199,6
+TECH-000764,Smart Home,Lighting,Brand-25,34.09,0.13533,30
+TECH-000765,Smart Home,Smart Devices,Brand-29,319.7,0.03389,8
+TECH-000766,Smart Home,Security,Brand-62,46.57,0.04687,19
+TECH-000767,Smart Home,Security,Brand-58,52.96,0.02217,6
+TECH-000768,Smart Home,Security,Brand-33,472.55,0.15254,29
+TECH-000769,Smart Home,Lighting,Brand-54,256.26,0.06186,17
+TECH-000770,Smart Home,Lighting,Brand-50,534.61,0.02501,6
+TECH-000771,Smart Home,Lighting,Brand-76,31.83,0.06484,5
+TECH-000772,Smart Home,Smart Devices,Brand-66,412.26,0.06925,35
+TECH-000773,Smart Home,Security,Brand-71,358.89,0.09265,10
+TECH-000774,Smart Home,Smart Devices,Brand-53,81.52,0.05848,24
+TECH-000775,Smart Home,Lighting,Brand-11,59.41,0.11773,28
+TECH-000776,Smart Home,Security,Brand-18,209.37,0.01598,14
+TECH-000777,Smart Home,Security,Brand-55,250.73,0.04266,22
+TECH-000778,Smart Home,Smart Devices,Brand-44,90.3,0.02241,30
+TECH-000779,Smart Home,Security,Brand-80,294.17,0.19322,5
+TECH-000780,Smart Home,Lighting,Brand-69,201.82,0.02822,14
+TECH-000781,Smart Home,Lighting,Brand-80,325.7,0.15177,23
+TECH-000782,Smart Home,Security,Brand-49,182.07,0.0155,6
+TECH-000783,Smart Home,Lighting,Brand-59,74.77,0.1183,32
+TECH-000784,Smart Home,Security,Brand-17,29.04,0.02612,31
+TECH-000785,Smart Home,Lighting,Brand-03,28.56,0.01736,20
+TECH-000786,Smart Home,Security,Brand-21,182.6,0.08823,17
+TECH-000787,Smart Home,Smart Devices,Brand-55,65.23,0.10437,31
+TECH-000788,Smart Home,Smart Devices,Brand-75,656.52,0.10566,27
+TECH-000789,Smart Home,Smart Devices,Brand-66,52.04,0.01501,7
+TECH-000790,Smart Home,Security,Brand-44,112.44,0.11181,18
+TECH-000791,Smart Home,Lighting,Brand-52,244.1,0.04951,19
+TECH-000792,Smart Home,Security,Brand-49,86.27,0.03989,4
+TECH-000793,Smart Home,Lighting,Brand-36,105.82,0.16457,28
+TECH-000794,Smart Home,Security,Brand-71,177.26,0.07349,10
+TECH-000795,Smart Home,Smart Devices,Brand-31,322.59,0.05349,12
+TECH-000796,Smart Home,Lighting,Brand-33,377.95,0.05152,13
+TECH-000797,Smart Home,Lighting,Brand-53,572.28,0.12302,9
+TECH-000798,Smart Home,Smart Devices,Brand-79,114.97,0.04628,16
+TECH-000799,Smart Home,Lighting,Brand-09,72.07,0.04621,30
+TECH-000800,Smart Home,Security,Brand-53,98.16,0.03009,21
+TECH-000801,Smart Home,Smart Devices,Brand-50,28.21,0.01403,3
+TECH-000802,Smart Home,Security,Brand-74,57.42,0.03528,6
+TECH-000803,Smart Home,Security,Brand-33,62.41,0.03793,20
+TECH-000804,Smart Home,Security,Brand-16,42.87,0.09767,6
+TECH-000805,Smart Home,Lighting,Brand-44,74.85,0.01837,16
+TECH-000806,Smart Home,Security,Brand-32,575.77,0.05607,6
+TECH-000807,Smart Home,Smart Devices,Brand-79,40.74,0.22267,24
+TECH-000808,Smart Home,Lighting,Brand-59,669.65,0.11286,5
+TECH-000809,Smart Home,Smart Devices,Brand-50,49.34,0.07946,7
+TECH-000810,Smart Home,Lighting,Brand-25,556.67,0.13182,7
+TECH-000811,Smart Home,Smart Devices,Brand-52,88.43,0.12264,22
+TECH-000812,Smart Home,Security,Brand-32,541.34,0.02625,21
+TECH-000813,Smart Home,Lighting,Brand-43,41.1,0.09811,6
+TECH-000814,Smart Home,Lighting,Brand-66,41.9,0.14921,11
+TECH-000815,Smart Home,Security,Brand-57,28.04,0.17318,21
+TECH-000816,Smart Home,Security,Brand-10,42.76,0.02935,25
+TECH-000817,Smart Home,Security,Brand-55,178.43,0.03169,18
+TECH-000818,Smart Home,Lighting,Brand-42,255.28,0.08043,22
+TECH-000819,Smart Home,Smart Devices,Brand-71,163.26,0.08411,28
+TECH-000820,Smart Home,Lighting,Brand-57,73.0,0.01423,5
+TECH-000821,Smart Home,Security,Brand-79,25.95,0.0215,7
+TECH-000822,Smart Home,Smart Devices,Brand-54,43.85,0.06941,12
+TECH-000823,Smart Home,Lighting,Brand-64,73.69,0.12665,24
+TECH-000824,Smart Home,Smart Devices,Brand-08,41.71,0.06169,28
+TECH-000825,Smart Home,Smart Devices,Brand-42,524.5,0.03092,25
+TECH-000826,Smart Home,Security,Brand-27,26.0,0.03518,11
+TECH-000827,Smart Home,Lighting,Brand-78,356.21,0.0233,27
+TECH-000828,Smart Home,Lighting,Brand-75,58.89,0.09971,20
+TECH-000829,Smart Home,Security,Brand-46,64.29,0.1162,11
+TECH-000830,Smart Home,Lighting,Brand-21,218.66,0.12682,7
+TECH-000831,Networking,Mesh Wi-Fi,Brand-66,153.37,0.07691,25
+TECH-000832,Networking,Networking Accessories,Brand-49,283.61,0.0104,31
+TECH-000833,Networking,Networking Accessories,Brand-08,78.9,0.1617,9
+TECH-000834,Networking,Routers,Brand-40,70.83,0.03092,5
+TECH-000835,Networking,Routers,Brand-49,55.91,0.03269,33
+TECH-000836,Networking,Networking Accessories,Brand-74,86.46,0.06346,21
+TECH-000837,Networking,Networking Accessories,Brand-53,139.34,0.03038,31
+TECH-000838,Networking,Networking Accessories,Brand-50,46.61,0.03018,30
+TECH-000839,Networking,Routers,Brand-60,71.57,0.1447,16
+TECH-000840,Networking,Networking Accessories,Brand-43,196.19,0.12928,6
+TECH-000841,Networking,Routers,Brand-24,313.88,0.04727,19
+TECH-000842,Networking,Networking Accessories,Brand-43,269.13,0.08769,12
+TECH-000843,Networking,Routers,Brand-08,558.63,0.08953,17
+TECH-000844,Networking,Routers,Brand-29,110.42,0.01123,27
+TECH-000845,Networking,Routers,Brand-26,185.45,0.05643,15
+TECH-000846,Networking,Routers,Brand-01,431.39,0.05097,22
+TECH-000847,Networking,Mesh Wi-Fi,Brand-06,351.83,0.05306,15
+TECH-000848,Networking,Routers,Brand-11,622.79,0.22446,26
+TECH-000849,Networking,Routers,Brand-15,35.51,0.05003,32
+TECH-000850,Networking,Mesh Wi-Fi,Brand-54,521.0,0.06537,28
+TECH-000851,Networking,Routers,Brand-79,312.67,0.02956,13
+TECH-000852,Networking,Mesh Wi-Fi,Brand-64,512.52,0.04874,11
+TECH-000853,Networking,Networking Accessories,Brand-52,46.54,0.06266,23
+TECH-000854,Networking,Mesh Wi-Fi,Brand-37,148.88,0.0605,23
+TECH-000855,Networking,Mesh Wi-Fi,Brand-22,65.7,0.1408,29
+TECH-000856,Networking,Mesh Wi-Fi,Brand-14,71.49,0.29063,32
+TECH-000857,Networking,Networking Accessories,Brand-33,128.83,0.02175,7
+TECH-000858,Networking,Networking Accessories,Brand-26,129.75,0.12779,3
+TECH-000859,Networking,Mesh Wi-Fi,Brand-58,379.44,0.01706,3
+TECH-000860,Networking,Networking Accessories,Brand-01,93.82,0.11155,23
+TECH-000861,Networking,Routers,Brand-18,76.42,0.28432,11
+TECH-000862,Networking,Mesh Wi-Fi,Brand-66,342.72,0.10584,28
+TECH-000863,Networking,Mesh Wi-Fi,Brand-37,63.75,0.1113,29
+TECH-000864,Networking,Networking Accessories,Brand-14,450.9,0.01193,33
+TECH-000865,Networking,Routers,Brand-38,586.1,0.06944,11
+TECH-000866,Networking,Routers,Brand-50,109.46,0.03512,11
+TECH-000867,Networking,Routers,Brand-16,566.94,0.02838,26
+TECH-000868,Networking,Networking Accessories,Brand-05,227.68,0.02145,25
+TECH-000869,Networking,Mesh Wi-Fi,Brand-15,231.36,0.07382,12
+TECH-000870,Networking,Routers,Brand-31,73.77,0.04936,26
+TECH-000871,Networking,Mesh Wi-Fi,Brand-51,130.83,0.0274,28
+TECH-000872,Networking,Networking Accessories,Brand-80,77.17,0.07374,12
+TECH-000873,Networking,Networking Accessories,Brand-27,92.43,0.1449,5
+TECH-000874,Networking,Routers,Brand-23,61.51,0.04923,20
+TECH-000875,Networking,Networking Accessories,Brand-76,261.92,0.03783,10
+TECH-000876,Networking,Networking Accessories,Brand-56,46.65,0.12146,4
+TECH-000877,Networking,Mesh Wi-Fi,Brand-68,323.36,0.05878,5
+TECH-000878,Networking,Networking Accessories,Brand-02,105.16,0.07113,13
+TECH-000879,Networking,Routers,Brand-06,642.48,0.0965,16
+TECH-000880,Networking,Mesh Wi-Fi,Brand-06,299.76,0.12951,26
+TECH-000881,Networking,Mesh Wi-Fi,Brand-01,59.88,0.01501,12
+TECH-000882,Networking,Mesh Wi-Fi,Brand-32,50.25,0.0234,9
+TECH-000883,Networking,Networking Accessories,Brand-05,42.97,0.03704,18
+TECH-000884,Networking,Routers,Brand-10,617.12,0.05809,34
+TECH-000885,Networking,Routers,Brand-49,282.62,0.03221,10
+TECH-000886,Networking,Routers,Brand-44,60.72,0.02298,5
+TECH-000887,Networking,Mesh Wi-Fi,Brand-54,625.03,0.22154,21
+TECH-000888,Networking,Networking Accessories,Brand-28,253.72,0.09124,4
+TECH-000889,Networking,Networking Accessories,Brand-01,101.58,0.05369,23
+TECH-000890,Networking,Networking Accessories,Brand-66,74.23,0.02895,19
+TECH-000891,Networking,Networking Accessories,Brand-07,41.43,0.16643,7
+TECH-000892,Networking,Networking Accessories,Brand-47,53.2,0.03217,12
+TECH-000893,Networking,Routers,Brand-45,37.86,0.02116,10
+TECH-000894,Networking,Mesh Wi-Fi,Brand-21,108.75,0.07704,21
+TECH-000895,Networking,Mesh Wi-Fi,Brand-75,54.94,0.05042,13
+TECH-000896,Networking,Networking Accessories,Brand-60,509.56,0.08413,24
+TECH-000897,Networking,Routers,Brand-01,118.25,0.03318,9
+TECH-000898,Networking,Routers,Brand-51,46.24,0.11199,14
+TECH-000899,Networking,Networking Accessories,Brand-48,352.6,0.04537,31
+TECH-000900,Networking,Networking Accessories,Brand-49,98.69,0.06248,3
+TECH-000901,Networking,Networking Accessories,Brand-22,91.95,0.09489,4
+TECH-000902,Networking,Networking Accessories,Brand-16,267.06,0.06317,7
+TECH-000903,Networking,Mesh Wi-Fi,Brand-16,253.1,0.04721,14
+TECH-000904,Networking,Mesh Wi-Fi,Brand-20,126.34,0.04301,6
+TECH-000905,Networking,Mesh Wi-Fi,Brand-14,46.87,0.0501,17
+TECH-000906,Networking,Networking Accessories,Brand-20,80.45,0.03268,14
+TECH-000907,Networking,Networking Accessories,Brand-46,482.85,0.03328,28
+TECH-000908,Networking,Routers,Brand-71,48.95,0.08536,21
+TECH-000909,Networking,Mesh Wi-Fi,Brand-71,364.39,0.09096,7
+TECH-000910,Networking,Networking Accessories,Brand-34,176.1,0.08166,11
+TECH-000911,Networking,Routers,Brand-65,39.03,0.01768,29
+TECH-000912,Networking,Routers,Brand-16,182.54,0.01942,4
+TECH-000913,Networking,Routers,Brand-06,267.51,0.0402,30
+TECH-000914,Networking,Mesh Wi-Fi,Brand-40,68.15,0.05532,9
+TECH-000915,Networking,Routers,Brand-12,564.19,0.11141,13
+TECH-000916,Networking,Mesh Wi-Fi,Brand-56,228.16,0.03847,26
+TECH-000917,Networking,Routers,Brand-39,383.96,0.0417,7
+TECH-000918,Networking,Routers,Brand-51,47.6,0.07344,24
+TECH-000919,Networking,Routers,Brand-08,78.31,0.03503,30
+TECH-000920,Networking,Mesh Wi-Fi,Brand-11,219.54,0.02485,16
+TECH-000921,Networking,Mesh Wi-Fi,Brand-29,124.15,0.02014,27
+TECH-000922,Networking,Mesh Wi-Fi,Brand-20,147.16,0.14526,19
+TECH-000923,Networking,Networking Accessories,Brand-40,318.92,0.01378,7
+TECH-000924,Networking,Routers,Brand-39,549.5,0.04969,13
+TECH-000925,Networking,Routers,Brand-58,648.88,0.08099,33
+TECH-000926,Networking,Routers,Brand-38,37.71,0.02397,22
+TECH-000927,Networking,Networking Accessories,Brand-75,535.05,0.07702,28
+TECH-000928,Networking,Mesh Wi-Fi,Brand-39,82.12,0.02269,5
+TECH-000929,Networking,Routers,Brand-07,47.12,0.06267,13
+TECH-000930,Networking,Routers,Brand-64,124.39,0.02832,26
+TECH-000931,Storage,SSD,Brand-68,148.19,0.07642,6
+TECH-000932,Storage,Memory Cards,Brand-47,107.16,0.13402,10
+TECH-000933,Storage,Memory Cards,Brand-03,49.75,0.04194,17
+TECH-000934,Storage,External Drives,Brand-27,64.08,0.07222,20
+TECH-000935,Storage,Memory Cards,Brand-42,52.7,0.21336,27
+TECH-000936,Storage,Memory Cards,Brand-16,33.72,0.065,6
+TECH-000937,Storage,Memory Cards,Brand-64,185.4,0.14563,32
+TECH-000938,Storage,Memory Cards,Brand-72,73.5,0.01682,4
+TECH-000939,Storage,SSD,Brand-27,22.74,0.01463,12
+TECH-000940,Storage,External Drives,Brand-75,128.21,0.11626,18
+TECH-000941,Storage,Memory Cards,Brand-26,182.39,0.03922,12
+TECH-000942,Storage,External Drives,Brand-11,144.38,0.0499,13
+TECH-000943,Storage,SSD,Brand-52,199.52,0.08162,15
+TECH-000944,Storage,External Drives,Brand-43,385.42,0.10449,4
+TECH-000945,Storage,External Drives,Brand-41,34.35,0.04865,23
+TECH-000946,Storage,SSD,Brand-43,415.52,0.13147,18
+TECH-000947,Storage,SSD,Brand-70,51.73,0.09692,24
+TECH-000948,Storage,External Drives,Brand-45,39.15,0.04856,25
+TECH-000949,Storage,External Drives,Brand-36,457.64,0.05897,32
+TECH-000950,Storage,SSD,Brand-20,202.58,0.0595,35
+TECH-000951,Storage,Memory Cards,Brand-75,232.69,0.1167,27
+TECH-000952,Storage,SSD,Brand-39,198.15,0.11711,24
+TECH-000953,Storage,External Drives,Brand-42,317.72,0.10188,4
+TECH-000954,Storage,Memory Cards,Brand-33,295.46,0.06777,20
+TECH-000955,Storage,Memory Cards,Brand-09,106.98,0.05021,35
+TECH-000956,Storage,SSD,Brand-44,108.84,0.09499,4
+TECH-000957,Storage,External Drives,Brand-50,43.16,0.05202,26
+TECH-000958,Storage,SSD,Brand-23,334.87,0.02323,31
+TECH-000959,Storage,SSD,Brand-33,177.65,0.07596,14
+TECH-000960,Storage,External Drives,Brand-70,26.63,0.09047,31
+TECH-000961,Storage,Memory Cards,Brand-46,304.51,0.05214,32
+TECH-000962,Storage,Memory Cards,Brand-60,45.48,0.04582,5
+TECH-000963,Storage,External Drives,Brand-26,59.47,0.06421,22
+TECH-000964,Storage,External Drives,Brand-61,47.98,0.09483,9
+TECH-000965,Storage,SSD,Brand-71,66.91,0.05452,3
+TECH-000966,Storage,Memory Cards,Brand-22,245.44,0.02212,13
+TECH-000967,Storage,Memory Cards,Brand-45,198.1,0.06645,3
+TECH-000968,Storage,SSD,Brand-51,533.6,0.03337,28
+TECH-000969,Storage,SSD,Brand-02,397.87,0.08446,11
+TECH-000970,Storage,External Drives,Brand-28,273.82,0.09085,3
+TECH-000971,Storage,SSD,Brand-64,241.23,0.02191,15
+TECH-000972,Storage,SSD,Brand-64,55.94,0.03769,34
+TECH-000973,Storage,Memory Cards,Brand-45,88.02,0.10305,15
+TECH-000974,Storage,External Drives,Brand-65,83.81,0.04683,30
+TECH-000975,Storage,SSD,Brand-46,439.18,0.04,14
+TECH-000976,Storage,Memory Cards,Brand-73,321.85,0.11142,21
+TECH-000977,Storage,SSD,Brand-55,239.96,0.22265,29
+TECH-000978,Storage,SSD,Brand-24,104.32,0.06493,22
+TECH-000979,Storage,External Drives,Brand-49,341.23,0.07337,21
+TECH-000980,Storage,Memory Cards,Brand-60,215.33,0.07262,28
+TECH-000981,Storage,Memory Cards,Brand-34,339.24,0.16188,15
+TECH-000982,Storage,SSD,Brand-78,169.52,0.03305,26
+TECH-000983,Storage,External Drives,Brand-65,103.69,0.08793,18
+TECH-000984,Storage,SSD,Brand-49,480.24,0.02105,26
+TECH-000985,Storage,External Drives,Brand-74,500.03,0.07221,33
+TECH-000986,Storage,External Drives,Brand-06,35.39,0.07185,20
+TECH-000987,Storage,External Drives,Brand-70,112.39,0.27856,22
+TECH-000988,Storage,External Drives,Brand-80,106.97,0.14822,17
+TECH-000989,Storage,External Drives,Brand-68,33.27,0.13523,18
+TECH-000990,Storage,SSD,Brand-03,21.12,0.11099,18
+TECH-000991,Storage,SSD,Brand-64,206.99,0.1915,26
+TECH-000992,Storage,External Drives,Brand-19,33.37,0.05674,13
+TECH-000993,Storage,External Drives,Brand-71,121.39,0.02417,7
+TECH-000994,Storage,SSD,Brand-34,95.25,0.29542,18
+TECH-000995,Storage,SSD,Brand-69,29.23,0.18597,24
+TECH-000996,Storage,External Drives,Brand-12,62.55,0.14711,20
+TECH-000997,Storage,Memory Cards,Brand-40,282.63,0.10377,19
+TECH-000998,Storage,External Drives,Brand-42,109.98,0.06774,26
+TECH-000999,Storage,Memory Cards,Brand-15,400.79,0.13486,13
+TECH-001000,Storage,Memory Cards,Brand-02,346.67,0.11331,18
+TECH-001001,Storage,SSD,Brand-61,55.28,0.05635,10
+TECH-001002,Storage,SSD,Brand-23,87.62,0.07954,13
+TECH-001003,Storage,External Drives,Brand-21,302.99,0.13768,8
+TECH-001004,Storage,SSD,Brand-51,253.04,0.0561,29
+TECH-001005,Storage,External Drives,Brand-74,219.24,0.02837,35
+TECH-001006,Storage,External Drives,Brand-60,99.53,0.09227,28
+TECH-001007,Storage,SSD,Brand-27,287.13,0.09655,18
+TECH-001008,Storage,SSD,Brand-39,23.17,0.08642,35
+TECH-001009,Storage,Memory Cards,Brand-23,85.49,0.06402,3
+TECH-001010,Storage,External Drives,Brand-36,41.47,0.06882,33
+TECH-001011,Storage,SSD,Brand-20,32.15,0.03446,11
+TECH-001012,Storage,SSD,Brand-32,175.91,0.02205,13
+TECH-001013,Storage,Memory Cards,Brand-49,382.3,0.05844,17
+TECH-001014,Storage,External Drives,Brand-68,33.96,0.02555,13
+TECH-001015,Storage,SSD,Brand-23,157.04,0.12444,7
+TECH-001016,Storage,Memory Cards,Brand-28,183.29,0.05983,21
+TECH-001017,Storage,Memory Cards,Brand-52,185.74,0.04189,9
+TECH-001018,Storage,SSD,Brand-42,489.99,0.10065,22
+TECH-001019,Storage,SSD,Brand-05,140.87,0.14072,5
+TECH-001020,Storage,SSD,Brand-41,287.77,0.0574,20
+TECH-001021,Storage,SSD,Brand-66,22.11,0.03687,17
+TECH-001022,Storage,SSD,Brand-23,244.9,0.05915,14
+TECH-001023,Storage,External Drives,Brand-69,45.36,0.11204,34
+TECH-001024,Storage,SSD,Brand-44,55.74,0.11272,9
+TECH-001025,Storage,External Drives,Brand-13,26.33,0.06345,20
+TECH-001026,Accessories,Cables,Brand-74,17.29,0.1104,32
+TECH-001027,Accessories,Power,Brand-20,93.88,0.15363,14
+TECH-001028,Accessories,Cables,Brand-78,12.75,0.12061,15
+TECH-001029,Accessories,Bags & Cases,Brand-49,29.49,0.11177,4
+TECH-001030,Accessories,Power,Brand-63,140.49,0.25473,31
+TECH-001031,Accessories,Cables,Brand-23,63.49,0.07362,5
+TECH-001032,Accessories,Bags & Cases,Brand-80,14.87,0.0269,17
+TECH-001033,Accessories,Bags & Cases,Brand-08,15.61,0.55056,15
+TECH-001034,Accessories,Bags & Cases,Brand-29,74.36,0.17252,15
+TECH-001035,Accessories,Power,Brand-08,70.46,0.1701,10
+TECH-001036,Accessories,Bags & Cases,Brand-23,37.14,0.06362,12
+TECH-001037,Accessories,Cables,Brand-35,8.75,0.10624,5
+TECH-001038,Accessories,Cables,Brand-79,64.07,0.05827,25
+TECH-001039,Accessories,Power,Brand-27,13.93,0.1223,29
+TECH-001040,Accessories,Power,Brand-58,114.48,0.09222,31
+TECH-001041,Accessories,Power,Brand-61,291.69,0.04957,32
+TECH-001042,Accessories,Bags & Cases,Brand-33,112.86,0.22755,29
+TECH-001043,Accessories,Cables,Brand-52,44.78,0.08534,25
+TECH-001044,Accessories,Bags & Cases,Brand-58,38.2,0.11455,30
+TECH-001045,Accessories,Power,Brand-20,261.29,0.32014,6
+TECH-001046,Accessories,Bags & Cases,Brand-17,238.13,0.03333,32
+TECH-001047,Accessories,Bags & Cases,Brand-14,65.27,0.25844,10
+TECH-001048,Accessories,Cables,Brand-77,110.62,0.17847,29
+TECH-001049,Accessories,Power,Brand-16,17.2,0.12404,29
+TECH-001050,Accessories,Power,Brand-09,11.09,0.09686,26
+TECH-001051,Accessories,Bags & Cases,Brand-25,191.67,0.07087,31
+TECH-001052,Accessories,Cables,Brand-61,51.08,0.09722,17
+TECH-001053,Accessories,Power,Brand-28,43.09,0.10656,12
+TECH-001054,Accessories,Cables,Brand-19,230.97,0.02401,8
+TECH-001055,Accessories,Power,Brand-08,26.16,0.04543,29
+TECH-001056,Accessories,Cables,Brand-67,140.16,0.0612,19
+TECH-001057,Accessories,Cables,Brand-51,88.14,0.06992,15
+TECH-001058,Accessories,Bags & Cases,Brand-53,94.3,0.13136,29
+TECH-001059,Accessories,Power,Brand-57,47.47,0.16196,29
+TECH-001060,Accessories,Bags & Cases,Brand-53,261.24,0.24316,5
+TECH-001061,Accessories,Power,Brand-19,235.3,0.0857,25
+TECH-001062,Accessories,Bags & Cases,Brand-43,259.73,0.05082,7
+TECH-001063,Accessories,Cables,Brand-18,100.46,0.14064,3
+TECH-001064,Accessories,Cables,Brand-09,13.96,0.08717,21
+TECH-001065,Accessories,Power,Brand-63,84.04,0.15621,3
+TECH-001066,Accessories,Cables,Brand-22,8.46,0.05196,9
+TECH-001067,Accessories,Cables,Brand-02,15.26,0.13401,17
+TECH-001068,Accessories,Power,Brand-50,78.36,0.18931,33
+TECH-001069,Accessories,Bags & Cases,Brand-12,62.63,0.26211,10
+TECH-001070,Accessories,Cables,Brand-25,38.13,0.11535,15
+TECH-001071,Accessories,Cables,Brand-55,22.06,0.74899,23
+TECH-001072,Accessories,Bags & Cases,Brand-09,77.84,0.06795,20
+TECH-001073,Accessories,Power,Brand-44,109.9,0.06863,7
+TECH-001074,Accessories,Cables,Brand-51,237.56,0.15217,23
+TECH-001075,Accessories,Bags & Cases,Brand-34,75.93,0.02908,12
+TECH-001076,Accessories,Cables,Brand-57,39.39,0.07881,25
+TECH-001077,Accessories,Power,Brand-23,142.72,0.16662,31
+TECH-001078,Accessories,Power,Brand-06,85.18,0.087,23
+TECH-001079,Accessories,Power,Brand-57,113.71,0.02667,5
+TECH-001080,Accessories,Cables,Brand-41,37.2,0.1477,12
+TECH-001081,Accessories,Power,Brand-49,33.0,0.1879,15
+TECH-001082,Accessories,Bags & Cases,Brand-54,39.06,0.07037,26
+TECH-001083,Accessories,Bags & Cases,Brand-03,43.94,0.14307,3
+TECH-001084,Accessories,Power,Brand-45,249.6,0.13446,13
+TECH-001085,Accessories,Cables,Brand-50,20.33,0.12649,7
+TECH-001086,Accessories,Power,Brand-14,16.74,0.35925,6
+TECH-001087,Accessories,Power,Brand-33,298.96,0.09956,8
+TECH-001088,Accessories,Bags & Cases,Brand-66,8.6,0.29448,16
+TECH-001089,Accessories,Power,Brand-58,220.14,0.03333,12
+TECH-001090,Accessories,Bags & Cases,Brand-47,9.23,0.04516,35
+TECH-001091,Accessories,Power,Brand-21,231.88,0.07674,30
+TECH-001092,Accessories,Power,Brand-57,51.89,0.19594,20
+TECH-001093,Accessories,Bags & Cases,Brand-25,75.7,0.10827,31
+TECH-001094,Accessories,Cables,Brand-35,16.06,0.07753,7
+TECH-001095,Accessories,Cables,Brand-43,102.94,0.22079,6
+TECH-001096,Accessories,Bags & Cases,Brand-43,195.06,0.29695,21
+TECH-001097,Accessories,Cables,Brand-38,51.04,0.23443,12
+TECH-001098,Accessories,Power,Brand-15,33.59,0.08031,13
+TECH-001099,Accessories,Power,Brand-53,57.64,0.11438,19
+TECH-001100,Accessories,Cables,Brand-14,185.15,0.08495,14
+TECH-001101,Accessories,Cables,Brand-45,16.96,0.11828,27
+TECH-001102,Accessories,Bags & Cases,Brand-08,13.23,0.08546,33
+TECH-001103,Accessories,Cables,Brand-41,66.93,0.11949,23
+TECH-001104,Accessories,Power,Brand-36,20.79,0.09024,14
+TECH-001105,Accessories,Bags & Cases,Brand-08,48.58,0.05385,33
+TECH-001106,Accessories,Cables,Brand-26,15.98,0.07514,23
+TECH-001107,Accessories,Cables,Brand-17,195.41,0.04221,31
+TECH-001108,Accessories,Bags & Cases,Brand-10,23.33,0.04027,17
+TECH-001109,Accessories,Bags & Cases,Brand-58,245.22,0.3151,4
+TECH-001110,Accessories,Power,Brand-11,288.36,0.32001,34
+TECH-001111,Accessories,Power,Brand-26,33.6,0.09778,7
+TECH-001112,Accessories,Bags & Cases,Brand-75,21.58,0.03845,14
+TECH-001113,Accessories,Power,Brand-13,48.63,0.04301,5
+TECH-001114,Accessories,Cables,Brand-46,253.79,0.06792,7
+TECH-001115,Accessories,Power,Brand-07,16.34,0.23507,33
+TECH-001116,Accessories,Cables,Brand-55,13.26,0.07169,19
+TECH-001117,Accessories,Power,Brand-36,10.98,0.04024,9
+TECH-001118,Accessories,Cables,Brand-18,30.81,0.1517,5
+TECH-001119,Accessories,Cables,Brand-80,43.43,0.35057,32
+TECH-001120,Accessories,Bags & Cases,Brand-58,37.07,0.15558,5
+TECH-001121,Accessories,Cables,Brand-02,18.93,0.03011,30
+TECH-001122,Accessories,Power,Brand-11,27.4,0.04564,8
+TECH-001123,Accessories,Bags & Cases,Brand-69,29.19,0.55241,12
+TECH-001124,Accessories,Power,Brand-06,15.59,0.08099,19
+TECH-001125,Accessories,Cables,Brand-49,14.37,0.11324,35
+TECH-001126,Accessories,Cables,Brand-45,232.58,0.04368,4
+TECH-001127,Accessories,Power,Brand-21,58.35,0.18305,34
+TECH-001128,Accessories,Cables,Brand-72,109.24,0.05604,10
+TECH-001129,Accessories,Power,Brand-73,25.04,0.12435,11
+TECH-001130,Accessories,Bags & Cases,Brand-56,84.98,0.22905,24
+TECH-001131,Heating & Cooling,Fans,Brand-41,651.92,0.11861,28
+TECH-001132,Heating & Cooling,Fans,Brand-65,192.24,0.0471,7
+TECH-001133,Heating & Cooling,Air Treatment,Brand-68,87.08,0.03939,4
+TECH-001134,Heating & Cooling,Air Treatment,Brand-42,135.08,0.03969,27
+TECH-001135,Heating & Cooling,Air Treatment,Brand-39,696.53,0.03895,24
+TECH-001136,Heating & Cooling,Heaters,Brand-27,73.9,0.00966,15
+TECH-001137,Heating & Cooling,Heaters,Brand-54,758.23,0.02597,19
+TECH-001138,Heating & Cooling,Fans,Brand-26,501.72,0.05927,31
+TECH-001139,Heating & Cooling,Heaters,Brand-32,768.14,0.0229,19
+TECH-001140,Heating & Cooling,Air Treatment,Brand-61,328.48,0.01939,8
+TECH-001141,Heating & Cooling,Heaters,Brand-64,44.93,0.04837,27
+TECH-001142,Heating & Cooling,Air Treatment,Brand-71,662.88,0.05117,8
+TECH-001143,Heating & Cooling,Fans,Brand-34,271.02,0.07138,6
+TECH-001144,Heating & Cooling,Heaters,Brand-35,119.6,0.01526,24
+TECH-001145,Heating & Cooling,Air Treatment,Brand-37,51.04,0.01819,14
+TECH-001146,Heating & Cooling,Heaters,Brand-09,358.38,0.0501,13
+TECH-001147,Heating & Cooling,Heaters,Brand-44,693.16,0.02485,8
+TECH-001148,Heating & Cooling,Heaters,Brand-39,54.99,0.03423,6
+TECH-001149,Heating & Cooling,Fans,Brand-15,515.08,0.04902,9
+TECH-001150,Heating & Cooling,Heaters,Brand-12,223.98,0.11436,23
+TECH-001151,Heating & Cooling,Fans,Brand-24,651.93,0.05729,17
+TECH-001152,Heating & Cooling,Fans,Brand-26,84.89,0.04913,32
+TECH-001153,Heating & Cooling,Heaters,Brand-59,337.93,0.0462,19
+TECH-001154,Heating & Cooling,Fans,Brand-50,89.58,0.03242,30
+TECH-001155,Heating & Cooling,Fans,Brand-62,164.49,0.05301,31
+TECH-001156,Heating & Cooling,Fans,Brand-78,568.99,0.0204,13
+TECH-001157,Heating & Cooling,Fans,Brand-64,761.96,0.03617,16
+TECH-001158,Heating & Cooling,Fans,Brand-49,889.37,0.06235,8
+TECH-001159,Heating & Cooling,Fans,Brand-64,153.13,0.04589,24
+TECH-001160,Heating & Cooling,Air Treatment,Brand-05,252.93,0.03605,17
+TECH-001161,Heating & Cooling,Fans,Brand-02,169.6,0.03994,5
+TECH-001162,Heating & Cooling,Air Treatment,Brand-14,334.82,0.03627,29
+TECH-001163,Heating & Cooling,Air Treatment,Brand-03,181.33,0.04269,19
+TECH-001164,Heating & Cooling,Fans,Brand-05,71.47,0.02766,4
+TECH-001165,Heating & Cooling,Heaters,Brand-34,131.76,0.0762,18
+TECH-001166,Heating & Cooling,Fans,Brand-05,216.34,0.04873,3
+TECH-001167,Heating & Cooling,Air Treatment,Brand-37,38.21,0.02598,24
+TECH-001168,Heating & Cooling,Fans,Brand-43,77.81,0.03871,31
+TECH-001169,Heating & Cooling,Heaters,Brand-20,263.42,0.03488,35
+TECH-001170,Heating & Cooling,Fans,Brand-52,186.03,0.01702,18
+TECH-001171,Heating & Cooling,Heaters,Brand-80,332.05,0.02889,26
+TECH-001172,Heating & Cooling,Air Treatment,Brand-28,198.49,0.07591,23
+TECH-001173,Heating & Cooling,Air Treatment,Brand-72,277.42,0.08552,28
+TECH-001174,Heating & Cooling,Heaters,Brand-28,323.78,0.02973,18
+TECH-001175,Heating & Cooling,Fans,Brand-09,466.57,0.0427,8
+TECH-001176,Heating & Cooling,Heaters,Brand-19,160.58,0.01147,5
+TECH-001177,Heating & Cooling,Fans,Brand-67,196.35,0.05593,35
+TECH-001178,Heating & Cooling,Fans,Brand-08,44.74,0.02333,32
+TECH-001179,Heating & Cooling,Air Treatment,Brand-17,42.49,0.07141,30
+TECH-001180,Heating & Cooling,Heaters,Brand-03,242.5,0.04174,27
+TECH-001181,Heating & Cooling,Air Treatment,Brand-05,57.26,0.02572,27
+TECH-001182,Heating & Cooling,Heaters,Brand-20,323.62,0.09196,14
+TECH-001183,Heating & Cooling,Fans,Brand-46,44.13,0.02409,5
+TECH-001184,Heating & Cooling,Air Treatment,Brand-16,38.22,0.05281,35
+TECH-001185,Heating & Cooling,Heaters,Brand-02,55.66,0.08453,19
+TECH-001186,Heating & Cooling,Heaters,Brand-46,63.06,0.08497,31
+TECH-001187,Heating & Cooling,Air Treatment,Brand-45,54.67,0.03881,27
+TECH-001188,Heating & Cooling,Air Treatment,Brand-38,33.54,0.04723,27
+TECH-001189,Heating & Cooling,Fans,Brand-14,37.7,0.03677,29
+TECH-001190,Heating & Cooling,Air Treatment,Brand-51,186.35,0.03106,24
+TECH-001191,Heating & Cooling,Heaters,Brand-39,501.6,0.04372,20
+TECH-001192,Heating & Cooling,Air Treatment,Brand-37,73.47,0.03072,31
+TECH-001193,Heating & Cooling,Fans,Brand-65,58.38,0.02233,12
+TECH-001194,Heating & Cooling,Heaters,Brand-37,56.62,0.10706,20
+TECH-001195,Heating & Cooling,Air Treatment,Brand-03,38.15,0.01566,19
+TECH-001196,Heating & Cooling,Air Treatment,Brand-47,77.49,0.03473,34
+TECH-001197,Heating & Cooling,Fans,Brand-66,78.59,0.01954,26
+TECH-001198,Heating & Cooling,Fans,Brand-40,126.42,0.06324,29
+TECH-001199,Heating & Cooling,Fans,Brand-80,393.74,0.02164,7
+TECH-001200,Heating & Cooling,Air Treatment,Brand-08,563.78,0.05488,9

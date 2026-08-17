@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+data/generated/fact_*.csv
+data/generated/*.npz
+outputs/temp/
+
+data/runtime/*
+!data/runtime/.gitkeep
+outputs/runtime/*
+!outputs/runtime/.gitkeep

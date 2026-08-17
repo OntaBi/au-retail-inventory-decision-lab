@@ -1,0 +1,4 @@
+cfc_id,city,state,service_region
+AU_CFC_01,Melbourne,VIC,VIC / SA / TAS
+AU_CFC_02,Sydney,NSW,NSW / ACT
+AU_CFC_03,Brisbane,QLD,QLD / WA

@@ -1,0 +1,5 @@
+recommended_action,recommendations,shortfall_units,protected_units,protected_sales,gross_protected_margin,action_cost,net_margin_benefit
+MONITOR / ACCEPT RISK,7,3.51,0,0.0,0.0,0.0,0.0
+NO ACTION,45099,0.0,0,0.0,0.0,0.0,0.0
+REPLENISH FROM CFC,47,26.66,48,3085.55,860.5,219.20000000000002,641.3
+TRANSFER STOCK,259,148.42,531,200023.31,58249.25,3273.25,54976.0

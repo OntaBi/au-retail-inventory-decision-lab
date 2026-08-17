@@ -1,0 +1,69 @@
+{
+  "forecast": {
+    "n_series": 45412,
+    "train_origins": 36,
+    "train_rows": 648000,
+    "validation_start": "2026-05-27",
+    "validation_end": "2026-06-23",
+    "validation_rows": 1271536,
+    "best_baseline": "blend_50_50",
+    "best_baseline_metrics": {
+      "mae": 0.7707028985023499,
+      "rmse": 1.1375775845237335,
+      "wape": 0.8820368647575378,
+      "bias": -0.09358860552310944
+    },
+    "xgboost_metrics": {
+      "mae": 0.7325477600097656,
+      "rmse": 0.9983302421447668,
+      "wape": 0.8383699059486389,
+      "bias": -0.05634785816073418
+    },
+    "relative_wape_improvement": 0.04950695436171196,
+    "routed_metrics": {
+      "mae": 0.7148100733757019,
+      "rmse": 1.0349804423046185,
+      "wape": 0.8180698752403259,
+      "bias": -0.11789429187774658
+    },
+    "routed_relative_improvement": 0.07252190024369982
+  },
+  "decision": {
+    "snapshot_date": "2026-06-23",
+    "series": 45412,
+    "risk_series": 313,
+    "risk_rate": 0.006892451334449044,
+    "action_mix": {
+      "MONITOR / ACCEPT RISK": 7,
+      "NO ACTION": 45099,
+      "REPLENISH FROM CFC": 47,
+      "TRANSFER STOCK": 259
+    },
+    "projected_shortfall_units": 178.58999999999997,
+    "protected_units": 579,
+    "protected_sales": 203108.86,
+    "gross_protected_margin": 59109.75,
+    "action_cost": 3492.45,
+    "net_margin_benefit": 55617.3
+  },
+  "evaluation": {
+    "snapshot_date": "2026-06-23",
+    "evaluation_horizon": "2026-06-24 to 2026-06-30",
+    "risk_series_flagged": 313,
+    "actioned_series": 306,
+    "actual_shortage_series_without_action": 132,
+    "risk_precision": 0.4217252396166134,
+    "actions_that_prevented_actual_loss": 129,
+    "action_precision": 0.4215686274509804,
+    "no_action_lost_units": 231.0,
+    "with_action_lost_units": 68.0,
+    "receiver_units_protected": 163.0,
+    "incremental_donor_lost_units": 5.0,
+    "net_units_protected_after_donor_check": 158.0,
+    "lost_unit_reduction_pct": 0.7056277056277056,
+    "actual_sales_protected": 62726.83999999999,
+    "actual_margin_protected": 18596.424166666668,
+    "action_cost": 3492.45,
+    "actual_net_margin_benefit": 15103.974166666667
+  }
+}

@@ -1,0 +1,18 @@
+[AU Retail] starting QUICK reproducible run
+[AU Retail] generated 82,333 active rows
+[AU Retail] matrix 2,823 x 365
+[AU Retail] trained baseline + XGBoost + routed forecast
+{
+  "series": 2823,
+  "risk_series": 31,
+  "lost_units_no_action": 165.0,
+  "lost_units_with_action": 150.0,
+  "units_protected": 15.0,
+  "sales_protected": 9229.152600000001,
+  "net_margin_benefit": 2466.4957799999997,
+  "action_mix": {
+    "NO ACTION": 2792,
+    "TRANSFER STOCK": 31
+  }
+}
+[AU Retail] complete in 4.6s
